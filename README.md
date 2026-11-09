@@ -1,6 +1,6 @@
 # grafica_pipeline — importação de produtos terceirizados no Odoo 17
 
-**Estúdio Refação** · versão de 02/11/2026
+**Estúdio Refação** · versão **1.0.0** (04/11/2026) · ver `CHANGELOG.md`
 
 Este projeto pega as duas planilhas que o fornecedor entrega (a de preços e a
 descrição detalhada copiada do site) e devolve **arquivos prontos para
@@ -48,6 +48,9 @@ pip install -r requirements.txt
 grafica_pipeline/
 ├── executar.py              ⭐ RODE ESTE (ele pergunta tudo)
 ├── requirements.txt         lista do que instalar
+├── CHANGELOG.md             histórico de versões
+├── tests/                   testes automáticos (python -m pytest)
+├── .gitignore               o que o Git ignora (ex.: saida/)
 ├── sku_registry.json        ⚠️ MEMÓRIA DOS SKUs — nunca apague nem troque
 ├── README.md                este arquivo
 ├── dados_entrada/           suas planilhas, uma subpasta por segmento
@@ -343,6 +346,9 @@ atualizada, sem ID existente é criada; nunca apaga.
   (não Etiquetas).
 - **Nomes de tamanho comercial** (A4, A5; F1, F2, F4...).
 - **Importação direta pelo Odoo (XML-RPC)**, sem passar por CSV.
+- **Preço que sobe com a quantidade** (dado do fornecedor, ex.: CART-0043 em
+  20000 un): a lista de custo usa a faixa mais alta, enquanto o fornecedor do
+  produto usa o menor preço. Impacto pequeno; tratar se incomodar.
 - **Margem por quantidade no Odoo:** conferir o comportamento da lista
   "Custo" quando a quantidade vendida fica entre duas faixas (o Odoo usa a
   faixa mínima imediatamente abaixo).
@@ -350,6 +356,10 @@ atualizada, sem ID existente é criada; nunca apaga.
 ---
 
 ## 15. Histórico
+
+**04/11/2026 — v1.0.0**
+- Versionado no Git, com testes automáticos, `.gitignore` e `CHANGELOG.md`.
+- Importação real validada no Odoo 17.
 
 **02/11/2026**
 - Produtos + fornecedor + "Subcontratar serviço" num **único arquivo**; lista
@@ -369,3 +379,45 @@ atualizada, sem ID existente é criada; nunca apaga.
   quantidade; novo `avisos_codigos_duplicados.csv`.
 - Registro de SKU fixo na pasta do projeto (não depende de onde você roda).
 - Novo `categorias_usadas.txt` e `requirements.txt`.
+
+---
+
+## 16. Versionamento e uso em vários computadores (Git/GitHub)
+
+### 16.1 Publicar pela primeira vez
+1. No GitHub, crie um repositório **privado** (as planilhas têm preços do
+   fornecedor e o registro tem seus SKUs). Não marque README nem .gitignore.
+2. Na pasta do projeto:
+
+```
+git remote add origin https://github.com/SEU_USUARIO/grafica_pipeline.git
+git push -u origin main --tags
+```
+
+### 16.2 Usar em outro computador
+```
+git clone https://github.com/SEU_USUARIO/grafica_pipeline.git
+cd grafica_pipeline
+python -m venv .venv
+.venv\Scripts\activate          (Windows)   |   source .venv/bin/activate  (Linux/Mac)
+pip install -r requirements.txt
+python -m pytest -q               (opcional: confirma que tudo funciona)
+python executar.py
+```
+
+### 16.3 Rotina de todo dia
+- **Antes** de rodar: `git pull` (traz o `sku_registry.json` mais novo).
+- **Depois** de rodar e importar: `git add sku_registry.json dados_entrada`,
+  `git commit -m "Importação <segmento> <data>"`, `git push`.
+- ⚠️ O `sku_registry.json` é a memória dos SKUs. **Sempre `pull` antes e `push`
+  depois**; rodar em dois computadores sem sincronizar cria SKUs diferentes
+  para o mesmo produto. Se der conflito no Git nesse arquivo, não escolha um
+  lado às cegas: peça ajuda.
+- Não versione a pasta `saida/` (já está no `.gitignore`): ela se refaz.
+
+### 16.4 Numeração de versões
+`MAJOR.MINOR.PATCH`. Ao mudar algo: anote em `CHANGELOG.md`, atualize
+`__version__` em `grafica_pipeline/__init__.py` e crie a etiqueta:
+`git tag -a v1.1.0 -m "descrição"` e `git push --tags`.
+
+---

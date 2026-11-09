@@ -8,7 +8,7 @@ Exemplo (rodando da pasta raiz do projeto):
     python -m grafica_pipeline.cli \
         --simplificada dados_entrada/zap_folheteria/tabelaprecozap_folheteria.xls \
         --detalhada dados_entrada/zap_folheteria/zap_Descritivos_folheteria.xlsx \
-        --fornecedor "Zap Gráfica" \
+        --fornecedor "Zap Gráfica e Editora LTDA" \
         --output saida/folheteria
 
 O registro de SKU (sku_registry.json) fica por padrão na raiz do projeto
@@ -30,7 +30,7 @@ def main() -> None:
     )
     parser.add_argument("--simplificada", required=True, help="Planilha simplificada do fornecedor")
     parser.add_argument("--detalhada", required=True, help="Planilha detalhada (copiada do site)")
-    parser.add_argument("--fornecedor", required=True, help="Nome do fornecedor (ex.: 'Zap Gráfica')")
+    parser.add_argument("--fornecedor", required=True, help="Nome do fornecedor (IDÊNTICO ao contato no Odoo)")
     parser.add_argument("--output", required=True, help="Pasta de saída dos CSVs (ex.: saida/folheteria)")
     parser.add_argument(
         "--registry", default=str(Path(__file__).resolve().parent.parent / "sku_registry.json"),
