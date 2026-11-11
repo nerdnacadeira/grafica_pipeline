@@ -82,11 +82,8 @@ Ele pergunta, nesta ordem:
 
 1. **Pasta com as duas planilhas** do fornecedor, ex.: `dados_entrada\zap_folheteria`
    (pode colar o caminho com ou sem aspas).
-2. **Qual arquivo é a planilha simplificada** (a que tem preço e quantidade) e
-   **qual é a detalhada** (descrição completa do site). Ele sempre pergunta e
-   nunca tenta adivinhar, porque já adivinhou errado uma vez.
-3. **Nome do fornecedor.** Tem que ser **idêntico** ao contato cadastrado no
-   Odoo: `Zap Gráfica e Editora LTDA`.
+2. **Qual arquivo é a planilha simplificada** (a que tem preço e quantidade) e **qual é a detalhada** (descrição completa do site). Ele sempre pergunta e nunca tenta adivinhar, porque já adivinhou errado uma vez.
+3. **Nome do fornecedor.** Tem que ser **idêntico** ao contato cadastrado no Odoo: `Zap Gráfica e Editora LTDA`.
 4. **Pasta de saída**, ex.: `saida\folheteria`.
 5. **Arquivo de registro de SKU.** Aperte Enter para usar o padrão (o
    `sku_registry.json` da pasta do projeto).
@@ -118,28 +115,17 @@ python -m grafica_pipeline.cli --simplificada dados_entrada/zap_folheteria/tabel
 | `avisos_codigos_duplicados.csv` | **Só aparece se necessário.** Casos em que o fornecedor tem 2 códigos para a mesma especificação e quantidade (ver seção 10). |
 | `opcional/atributos_extras.csv` | Campos extras (material, gramatura, acabamento...). **Só importe se esses campos existirem no módulo `refacao_grafica`.** Pode ignorar. |
 
-**Por que são só dois arquivos principais:** o Odoo importa um tipo de cadastro
-por arquivo, mas aceita as linhas "filhas" dentro do mesmo arquivo. Por isso o
-fornecedor entra junto com o produto (aparece como linhas extras logo abaixo
-de cada produto). A lista de preços de custo precisa de arquivo à parte
-porque, no Odoo 17, a tela de produtos não aceita regras de lista de preços.
+**Por que são só dois arquivos principais:** o Odoo importa um tipo de cadastro por arquivo, mas aceita as linhas "filhas" dentro do mesmo arquivo. Por isso o fornecedor entra junto com o produto (aparece como linhas extras logo abaixo de cada produto). A lista de preços de custo precisa de arquivo à parte porque, no Odoo 17, a tela de produtos não aceita regras de lista de preços.
 
-**Como ler o arquivo 1:** cada produto ocupa uma linha com todos os dados e,
-logo abaixo, uma linha por faixa de quantidade adicional, só com os dados do
-fornecedor. Não apague essas linhas em branco e não ordene o arquivo.
+**Como ler o arquivo 1:** cada produto ocupa uma linha com todos os dados e, logo abaixo, uma linha por faixa de quantidade adicional, só com os dados do fornecedor. Não apague essas linhas em branco e não ordene o arquivo.
 
 ---
 
 ## 6. Antes de importar (checklist, 5 minutos)
 
-1. **Fornecedor cadastrado** com o nome exatamente igual ao que você digitou
-   no passo 3 da seção 4.1, **ativo** (não arquivado) e não restrito a outra
-   empresa.
-2. **Categorias existem.** Abra o `categorias_usadas.txt`. O Odoo localiza a
-   categoria pelo **nome completo** (o caminho que aparece no produto, ex.:
-   `All / Gráfica / Cartões`). Se as suas ficam dentro de uma categoria-pai,
-   escreva esse caminho em `ODOO_CATEGORY_PREFIX`, no arquivo
-   `grafica_pipeline/config.py`, e rode de novo.
+1. **Fornecedor cadastrado** com o nome exatamente igual ao que você digitou no passo 3 da seção 4.1, **ativo** (não arquivado) e não restrito a outra empresa.
+2. **Categorias existem.** Abra o `categorias_usadas.txt`. O Odoo localiza a categoria pelo **nome completo** (o caminho que aparece no produto, ex.:
+   `All / Gráfica / Cartões`). Se as suas ficam dentro de uma categoria-pai, escreva esse caminho em `ODOO_CATEGORY_PREFIX`, no arquivo `grafica_pipeline/config.py`, e rode de novo.
 3. **Unidade de medida** chamada `Unidades` existe (o nome fica em
    `ODOO_THIRD_PARTY_DEFAULTS["uom"]`, no mesmo `config.py`).
 4. **Casas decimais dos preços com 4 ou mais.** Os custos têm 4 casas
@@ -184,11 +170,9 @@ antes.
 ### 7.3 Conferir
 
 - Abra um produto: ele deve estar como **Serviço**, com **"Subcontratar
-  serviço"** marcado e, na aba de compras, uma linha de fornecedor por faixa
-  de quantidade, cada uma com o **código do fornecedor**.
+  serviço"** marcado e, na aba de compras, uma linha de fornecedor por faixa de quantidade, cada uma com o **código do fornecedor**.
 - Abra a lista "Custo - ...": uma regra por produto e faixa.
-- Faça uma **cotação de teste** de 100 unidades, confirme a venda e veja se o
-  Odoo gerou o pedido de compra para o fornecedor, com o código da faixa certa.
+- Faça uma **cotação de teste** de 100 unidades, confirme a venda e veja se o Odoo gerou o pedido de compra para o fornecedor, com o código da faixa certa.
 
 ### 7.4 Ligar suas listas de margem ao custo
 
@@ -218,8 +202,7 @@ Não existe um modo "só preço". Faça o mesmo de sempre:
 2. Rode `python executar.py` (mesmo fornecedor, mesmo registro de SKU).
 3. Importe de novo o arquivo 1 e o arquivo 2.
 
-Como cada produto e cada faixa têm um código interno fixo, **o Odoo atualiza o
-que já existe e cria só o que é novo**. Nada duplica.
+Como cada produto e cada faixa têm um código interno fixo, **o Odoo atualiza o que já existe e cria só o que é novo**. Nada duplica.
 
 **Uma limitação:** se o fornecedor **parar de vender** uma faixa, a linha
 antiga **continua** no Odoo. A importação cria e atualiza, mas não apaga.
@@ -244,33 +227,20 @@ Apague essa linha manualmente.
 
 - **"linha(s) de cabeçalho repetido removida(s)"** — normal. O fornecedor
   repete o cabeçalho da tabela a cada categoria.
-- **"código(s) da planilha simplificada sem correspondência..."** — se a lista
-  só tiver nomes de categoria em maiúsculas (ex.: `FILIPETAS`, `PÔSTER`), é
-  normal: são títulos de seção. Se aparecer **código de produto de verdade**,
-  esse produto ficará só com a descrição curta. Confira as planilhas.
+- **"código(s) da planilha simplificada sem correspondência..."** — se a lista só tiver nomes de categoria em maiúsculas (ex.: `FILIPETAS`, `PÔSTER`), é normal: são títulos de seção. Se aparecer **código de produto de verdade**, esse produto ficará só com a descrição curta. Confira as planilhas.
 - **"código(s) duplicado(s) na planilha detalhada: CÓDIGO"** — normal. É o
   cabeçalho repetido dentro da planilha do site.
-- **"N quantidade(s) com 2+ códigos do fornecedor"** — o fornecedor tem dois
-  códigos para a mesma especificação e quantidade, com preços diferentes
-  (exemplo real: `6102` a R$ 138,50 e `6102A` a R$ 134,99). O programa mantém
-  **os dois** no cadastro de fornecedor (nenhum código se perde). O Odoo, ao
-  comprar, escolhe o **menor preço**, e a lista de custo segue a mesma regra.
-  O `avisos_codigos_duplicados.csv` lista cada caso para você conferir se é o
-  que você quer.
+- **"N quantidade(s) com 2+ códigos do fornecedor"** — o fornecedor tem dois códigos para a mesma especificação e quantidade, com preços diferentes (exemplo real: `6102` a R$ 138,50 e `6102A` a R$ 134,99). O programa mantém **os dois** no cadastro de fornecedor (nenhum código se perde). O Odoo, ao comprar, escolhe o **menor preço**, e a lista de custo segue a mesma regra.
+  O `avisos_codigos_duplicados.csv` lista cada caso para você conferir se é o que você quer.
 
 ---
 
 ## 11. Onde editar categorias e subcategorias
 
-Tudo em **`grafica_pipeline/extraction/categorization.py`**. São duas listas,
-na ordem em que o sistema as consulta:
+Tudo em **`grafica_pipeline/extraction/categorization.py`**. São duas listas, na ordem em que o sistema as consulta:
 
-1. **`SUBCATEGORY_KEYWORDS`**: palavra no texto da descrição → subcategoria.
-   Cada linha é `"Nome da Subcategoria": ["palavra1", "palavra2"]`. A ordem
-   importa: a primeira linha que bater vence.
-2. **`SIZE_RULES`**: se nenhuma palavra bateu, decide pelo **tamanho**. Cada
-   regra é `SizeRule("Nome", largura_mm, altura_mm, tolerancia_mm)`. Vale
-   para o papel em pé ou deitado. Já vem uma regra: ~100×200 mm vira Filipeta.
+1. **`SUBCATEGORY_KEYWORDS`**: palavra no texto da descrição → subcategoria. Cada linha é `"Nome da Subcategoria": ["palavra1", "palavra2"]`. A ordem importa: a primeira linha que bater vence.
+2. **`SIZE_RULES`**: se nenhuma palavra bateu, decide pelo **tamanho**. Cada regra é `SizeRule("Nome", largura_mm, altura_mm, tolerancia_mm)`. Vale para o papel em pé ou deitado. Já vem uma regra: ~100×200 mm vira Filipeta.
 3. Se nada bateu, mantém a categoria original da planilha do fornecedor.
 
 > Ao mudar essas regras, produtos **que já têm SKU mantêm o SKU**, mas o

@@ -3,6 +3,19 @@
 Leia esse arquivo e veja o que podemos executar numa ordem de complexidade. Classifique e crie um plano de ação para implementar essas ideias gradualmente sem quebrar nosso projeto. Sempre usando o versionamento como orientado na memória e na skill
 '''
 
+## Políticas de controle
+Marcar a política de controle de Faturas do Fornecedor em 'em Quantidades Solicitadas'
+
+
+## Editar categorias e subcategorias
+
+2. **`SIZE_RULES`**: se nenhuma palavra bateu, decide pelo **tamanho**. Cada regra é `SizeRule("Nome", largura_mm, altura_mm, tolerancia_mm)`. Vale para o papel em pé ou deitado. Já vem uma regra: ~100×200 mm vira Filipeta. 
+
+Esse item consta no README e eu gostaria de poder especificar uma categoria original para aplicar essa regra e gerar outras categorias. Por exemplo: 
+    - ~100×200 mm vira Filipeta somente em 'PANFLETOS, FLYERS E FOLHETOS'
+    - ~100x150 mm vira Panfleto somente em 'PANFLETOS, FLYERS E FOLHETOS'
+
+
 
 ## Local seguro para 'sku_registry.json'
 '''

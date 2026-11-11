@@ -1,0 +1,746 @@
+id,name,default_code,categ_id,detailed_type,company_id,purchase_ok,sale_ok,invoice_policy,uom_id,uom_po_id,service_to_purchase,seller_ids/id,seller_ids/partner_id,seller_ids/product_code,seller_ids/product_name,seller_ids/min_qty,seller_ids/price,seller_ids/delay
+product_CART-0001,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),CART-0001,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0001_AP240A,Zap Gráfica e Editora LTDA,AP240A,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),50,0.35,1
+,,,,,,,,,,,,seller_CART-0001_AP240B,Zap Gráfica e Editora LTDA,AP240B,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),100,0.255,1
+,,,,,,,,,,,,seller_CART-0001_AP240C1,Zap Gráfica e Editora LTDA,AP240C1,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),250,0.174,1
+,,,,,,,,,,,,seller_CART-0001_AP240D1,Zap Gráfica e Editora LTDA,AP240D1,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),500,0.155,1
+,,,,,,,,,,,,seller_CART-0001_AP240E2,Zap Gráfica e Editora LTDA,AP240E2,CARTÕES DE VISITA Apergaminhado 240g Colorido (91 x 51mm),1000,0.142,1
+product_CART-0002,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0002,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0002_AP240A1,Zap Gráfica e Editora LTDA,AP240A1,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.35,1
+,,,,,,,,,,,,seller_CART-0002_AP240B1,Zap Gráfica e Editora LTDA,AP240B1,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.275,1
+,,,,,,,,,,,,seller_CART-0002_AP240C2,Zap Gráfica e Editora LTDA,AP240C2,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.202,1
+,,,,,,,,,,,,seller_CART-0002_AP240D,Zap Gráfica e Editora LTDA,AP240D,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.169,1
+,,,,,,,,,,,,seller_CART-0002_AP240E1,Zap Gráfica e Editora LTDA,AP240E1,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.158,1
+product_CART-0003,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),CART-0003,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0003_AP240A2,Zap Gráfica e Editora LTDA,AP240A2,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),50,0.43,1
+,,,,,,,,,,,,seller_CART-0003_AP240B2,Zap Gráfica e Editora LTDA,AP240B2,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0003_AP240C,Zap Gráfica e Editora LTDA,AP240C,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),250,0.25,1
+,,,,,,,,,,,,seller_CART-0003_AP240D2,Zap Gráfica e Editora LTDA,AP240D2,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),500,0.217,1
+,,,,,,,,,,,,seller_CART-0003_AP240E,Zap Gráfica e Editora LTDA,AP240E,CARTÕES DE VISITA Apergaminhado 240g Colorido Frente e Verso (91 x 51mm),1000,0.204,1
+product_CART-0004,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),CART-0004,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0004_CS1X050,Zap Gráfica e Editora LTDA,CS1X050,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),50,0.27,1
+,,,,,,,,,,,,seller_CART-0004_CS1X0100,Zap Gráfica e Editora LTDA,CS1X0100,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),100,0.175,1
+,,,,,,,,,,,,seller_CART-0004_CS1X0250,Zap Gráfica e Editora LTDA,CS1X0250,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),250,0.11,1
+,,,,,,,,,,,,seller_CART-0004_CS1X0500,Zap Gráfica e Editora LTDA,CS1X0500,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),500,0.089,1
+,,,,,,,,,,,,seller_CART-0004_CS1X01000,Zap Gráfica e Editora LTDA,CS1X01000,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco (91 x 51mm),1000,0.083,1
+product_CART-0005,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),CART-0005,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0005_CS1X150,Zap Gráfica e Editora LTDA,CS1X150,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),50,0.27,1
+,,,,,,,,,,,,seller_CART-0005_FIDEL4,Zap Gráfica e Editora LTDA,FIDEL4,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),50,0.31,1
+,,,,,,,,,,,,seller_CART-0005_CS1X1100,Zap Gráfica e Editora LTDA,CS1X1100,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),100,0.175,1
+,,,,,,,,,,,,seller_CART-0005_FIDEL5,Zap Gráfica e Editora LTDA,FIDEL5,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),100,0.185,1
+,,,,,,,,,,,,seller_CART-0005_CS1X1250,Zap Gráfica e Editora LTDA,CS1X1250,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),250,0.114,1
+,,,,,,,,,,,,seller_CART-0005_FIDEL6,Zap Gráfica e Editora LTDA,FIDEL6,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),250,0.154,1
+,,,,,,,,,,,,seller_CART-0005_CS1X1500,Zap Gráfica e Editora LTDA,CS1X1500,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),500,0.101,1
+,,,,,,,,,,,,seller_CART-0005_CS1X11000,Zap Gráfica e Editora LTDA,CS1X11000,CARTÕES DE VISITA Apergaminhado 240g Preto e Branco Frente e Verso (91 x 51mm),1000,0.086,1
+product_CART-0006,CARTÕES DE VISITA Couché 250g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),CART-0006,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0006_CFHF50,Zap Gráfica e Editora LTDA,CFHF50,CARTÕES DE VISITA Couché 250g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),50,0.77,2
+,,,,,,,,,,,,seller_CART-0006_CFHF100,Zap Gráfica e Editora LTDA,CFHF100,CARTÕES DE VISITA Couché 250g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),100,0.605,2
+,,,,,,,,,,,,seller_CART-0006_CFHF250,Zap Gráfica e Editora LTDA,CFHF250,CARTÕES DE VISITA Couché 250g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),250,0.466,2
+product_CART-0007,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),CART-0007,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0007_CS4X050C,Zap Gráfica e Editora LTDA,CS4X050C,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),50,0.49,1
+,,,,,,,,,,,,seller_CART-0007_CS4X0100C,Zap Gráfica e Editora LTDA,CS4X0100C,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),100,0.345,1
+,,,,,,,,,,,,seller_CART-0007_CS4X0250C,Zap Gráfica e Editora LTDA,CS4X0250C,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),250,0.238,1
+,,,,,,,,,,,,seller_CART-0007_CS4X0500,Zap Gráfica e Editora LTDA,CS4X0500,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),500,0.199,1
+,,,,,,,,,,,,seller_CART-0007_CS4X01000,Zap Gráfica e Editora LTDA,CS4X01000,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido (91 x 51mm),1000,0.184,1
+product_CART-0008,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),CART-0008,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0008_CS4X450CO,Zap Gráfica e Editora LTDA,CS4X450CO,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),50,0.61,1
+,,,,,,,,,,,,seller_CART-0008_CS4X4100CO,Zap Gráfica e Editora LTDA,CS4X4100CO,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),100,0.435,1
+,,,,,,,,,,,,seller_CART-0008_CS4X4250CC,Zap Gráfica e Editora LTDA,CS4X4250CC,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),250,0.318,1
+,,,,,,,,,,,,seller_CART-0008_CS4X4500C,Zap Gráfica e Editora LTDA,CS4X4500C,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),500,0.173,1
+,,,,,,,,,,,,seller_CART-0008_CS4X41000C,Zap Gráfica e Editora LTDA,CS4X41000C,CARTÕES DE VISITA Couché 250g Laminação Brilho Colorido Frente e Verso (91 x 51mm),1000,0.156,1
+product_CART-0009,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),CART-0009,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0009_POP006,Zap Gráfica e Editora LTDA,POP006,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),50,0.49,1
+,,,,,,,,,,,,seller_CART-0009_POP015,Zap Gráfica e Editora LTDA,POP015,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),100,0.345,1
+,,,,,,,,,,,,seller_CART-0009_POP015C,Zap Gráfica e Editora LTDA,POP015C,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),250,0.242,1
+,,,,,,,,,,,,seller_CART-0009_POP01544,Zap Gráfica e Editora LTDA,POP01544,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),500,0.199,1
+,,,,,,,,,,,,seller_CART-0009_POP006C,Zap Gráfica e Editora LTDA,POP006C,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido (91 x 51mm),1000,0.184,1
+product_CART-0010,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido Frente e Verso (91 x 51mm),CART-0010,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0010_CLFO450C,Zap Gráfica e Editora LTDA,CLFO450C,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido Frente e Verso (91 x 51mm),50,0.61,1
+,,,,,,,,,,,,seller_CART-0010_CLFO4100C,Zap Gráfica e Editora LTDA,CLFO4100C,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido Frente e Verso (91 x 51mm),100,0.435,1
+,,,,,,,,,,,,seller_CART-0010_CLFO4250C,Zap Gráfica e Editora LTDA,CLFO4250C,CARTÕES DE VISITA Couché 250g Laminação Fosca Colorido Frente e Verso (91 x 51mm),250,0.254,1
+product_CART-0011,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),CART-0011,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0011_CLFO50,Zap Gráfica e Editora LTDA,CLFO50,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),50,0.55,1
+,,,,,,,,,,,,seller_CART-0011_CLFO100,Zap Gráfica e Editora LTDA,CLFO100,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),100,0.425,1
+,,,,,,,,,,,,seller_CART-0011_CLFO250,Zap Gráfica e Editora LTDA,CLFO250,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),250,0.31,1
+,,,,,,,,,,,,seller_CART-0011_CLFO500,Zap Gráfica e Editora LTDA,CLFO500,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),500,0.263,1
+,,,,,,,,,,,,seller_CART-0011_CLFO1000,Zap Gráfica e Editora LTDA,CLFO1000,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido (91 x 51mm),1000,0.251,1
+product_CART-0012,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),CART-0012,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0012_CLFO450,Zap Gráfica e Editora LTDA,CLFO450,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),50,0.77,1
+,,,,,,,,,,,,seller_CART-0012_CLFO4100,Zap Gráfica e Editora LTDA,CLFO4100,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),100,0.595,1
+,,,,,,,,,,,,seller_CART-0012_CLFO4250,Zap Gráfica e Editora LTDA,CLFO4250,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),250,0.39,1
+,,,,,,,,,,,,seller_CART-0012_CLFO4500,Zap Gráfica e Editora LTDA,CLFO4500,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),500,0.353,1
+,,,,,,,,,,,,seller_CART-0012_CLFO41000,Zap Gráfica e Editora LTDA,CLFO41000,CARTÕES DE VISITA Couché 250g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),1000,0.307,1
+product_CART-0013,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),CART-0013,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0013_SOFT00011,Zap Gráfica e Editora LTDA,SOFT00011,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),50,0.55,1
+,,,,,,,,,,,,seller_CART-0013_SOFT00012,Zap Gráfica e Editora LTDA,SOFT00012,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),100,0.375,1
+,,,,,,,,,,,,seller_CART-0013_SOFT00013,Zap Gráfica e Editora LTDA,SOFT00013,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),250,0.238,1
+,,,,,,,,,,,,seller_CART-0013_SOFT00014,Zap Gráfica e Editora LTDA,SOFT00014,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),500,0.213,1
+,,,,,,,,,,,,seller_CART-0013_SOFT00015,Zap Gráfica e Editora LTDA,SOFT00015,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido (91 x 51mm),1000,0.186,1
+product_CART-0014,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),CART-0014,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0014_SOFT00016,Zap Gráfica e Editora LTDA,SOFT00016,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),50,0.75,1
+,,,,,,,,,,,,seller_CART-0014_SOFT00017,Zap Gráfica e Editora LTDA,SOFT00017,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),100,0.495,1
+,,,,,,,,,,,,seller_CART-0014_SOFT00018,Zap Gráfica e Editora LTDA,SOFT00018,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),250,0.326,1
+,,,,,,,,,,,,seller_CART-0014_SOFT00019,Zap Gráfica e Editora LTDA,SOFT00019,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),500,0.301,1
+,,,,,,,,,,,,seller_CART-0014_SOFT00020,Zap Gráfica e Editora LTDA,SOFT00020,CARTÕES DE VISITA Couché 250g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),1000,0.268,1
+product_CART-0015,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),CART-0015,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0015_CH1X050,Zap Gráfica e Editora LTDA,CH1X050,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),50,0.39,1
+,,,,,,,,,,,,seller_CART-0015_CH1X0100,Zap Gráfica e Editora LTDA,CH1X0100,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),100,0.225,1
+,,,,,,,,,,,,seller_CART-0015_CH1X0250,Zap Gráfica e Editora LTDA,CH1X0250,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),250,0.138,1
+,,,,,,,,,,,,seller_CART-0015_CH1X0500,Zap Gráfica e Editora LTDA,CH1X0500,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),500,0.101,1
+,,,,,,,,,,,,seller_CART-0015_CH1X01000,Zap Gráfica e Editora LTDA,CH1X01000,CARTÕES DE VISITA Couché 250g Preto e Branco (91 x 51mm),1000,0.088,1
+product_CART-0016,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),CART-0016,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0016_CH1X150,Zap Gráfica e Editora LTDA,CH1X150,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),50,0.39,1
+,,,,,,,,,,,,seller_CART-0016_CH1X1100,Zap Gráfica e Editora LTDA,CH1X1100,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),100,0.235,1
+,,,,,,,,,,,,seller_CART-0016_CH1X1250,Zap Gráfica e Editora LTDA,CH1X1250,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),250,0.146,1
+,,,,,,,,,,,,seller_CART-0016_CH1X1500,Zap Gráfica e Editora LTDA,CH1X1500,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),500,0.109,1
+,,,,,,,,,,,,seller_CART-0016_CH1X11000,Zap Gráfica e Editora LTDA,CH1X11000,CARTÕES DE VISITA Couché 250g Preto e Branco Frente e Verso (91 x 51mm),1000,0.094,1
+product_CART-0017,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),CART-0017,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0017_CS4X050,Zap Gráfica e Editora LTDA,CS4X050,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),50,0.45,1
+,,,,,,,,,,,,seller_CART-0017_FIDEL1A,Zap Gráfica e Editora LTDA,FIDEL1A,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),50,0.45,1
+,,,,,,,,,,,,seller_CART-0017_CS4X0100,Zap Gráfica e Editora LTDA,CS4X0100,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),100,0.315,1
+,,,,,,,,,,,,seller_CART-0017_FIDEL2A,Zap Gráfica e Editora LTDA,FIDEL2A,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),100,0.305,1
+,,,,,,,,,,,,seller_CART-0017_CS4X0250,Zap Gráfica e Editora LTDA,CS4X0250,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),250,0.17,1
+,,,,,,,,,,,,seller_CART-0017_FIDEL3A,Zap Gráfica e Editora LTDA,FIDEL3A,CARTÕES DE VISITA Couché 250g Colorido (91 x 51mm),250,0.17,1
+product_CART-0018,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0018,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0018_CS4X150,Zap Gráfica e Editora LTDA,CS4X150,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.47,1
+,,,,,,,,,,,,seller_CART-0018_FIDEL1B,Zap Gráfica e Editora LTDA,FIDEL1B,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.47,1
+,,,,,,,,,,,,seller_CART-0018_CS4X1100,Zap Gráfica e Editora LTDA,CS4X1100,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0018_FIDEL2B,Zap Gráfica e Editora LTDA,FIDEL2B,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0018_CS4X1250,Zap Gráfica e Editora LTDA,CS4X1250,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.202,1
+,,,,,,,,,,,,seller_CART-0018_FIDEL3B,Zap Gráfica e Editora LTDA,FIDEL3B,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.202,1
+product_CART-0019,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),CART-0019,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0019_CS4X450,Zap Gráfica e Editora LTDA,CS4X450,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0019_FIDEL1,Zap Gráfica e Editora LTDA,FIDEL1,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0019_CS4X4100,Zap Gráfica e Editora LTDA,CS4X4100,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),100,0.395,1
+,,,,,,,,,,,,seller_CART-0019_FIDEL2,Zap Gráfica e Editora LTDA,FIDEL2,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),100,0.395,1
+,,,,,,,,,,,,seller_CART-0019_CS4X4250,Zap Gráfica e Editora LTDA,CS4X4250,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),250,0.218,1
+,,,,,,,,,,,,seller_CART-0019_FIDEL3,Zap Gráfica e Editora LTDA,FIDEL3,CARTÕES DE VISITA Couché 250g Colorido Frente e Verso (91 x 51mm),250,0.218,1
+product_CART-0020,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),CART-0020,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0020_CCF50C,Zap Gráfica e Editora LTDA,CCF50C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),250,0.146,2
+,,,,,,,,,,,,seller_CART-0020_CCF50,Zap Gráfica e Editora LTDA,CCF50,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),500,0.079,2
+,,,,,,,,,,,,seller_CART-0020_C2503,Zap Gráfica e Editora LTDA,C2503,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),1000,0.053,1
+,,,,,,,,,,,,seller_CART-0020_C2501,Zap Gráfica e Editora LTDA,C2501,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),2000,0.0488,1
+,,,,,,,,,,,,seller_CART-0020_C2503C,Zap Gráfica e Editora LTDA,C2503C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),3000,0.0468,1
+,,,,,,,,,,,,seller_CART-0020_C2503CC,Zap Gráfica e Editora LTDA,C2503CC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),5000,0.0447,1
+,,,,,,,,,,,,seller_CART-0020_C2503CCC,Zap Gráfica e Editora LTDA,C2503CCC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),10000,0.0432,1
+,,,,,,,,,,,,seller_CART-0020_C2503CCCC,Zap Gráfica e Editora LTDA,C2503CCCC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido (91 x 51mm),20000,0.0383,1
+product_CART-0021,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0021,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0021_CBF51C,Zap Gráfica e Editora LTDA,CBF51C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.15,2
+,,,,,,,,,,,,seller_CART-0021_CBF51,Zap Gráfica e Editora LTDA,CBF51,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.089,2
+,,,,,,,,,,,,seller_CART-0021_C2504,Zap Gráfica e Editora LTDA,C2504,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.056,1
+,,,,,,,,,,,,seller_CART-0021_C2502,Zap Gráfica e Editora LTDA,C2502,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),2000,0.0508,1
+,,,,,,,,,,,,seller_CART-0021_C2504C,Zap Gráfica e Editora LTDA,C2504C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.0488,1
+,,,,,,,,,,,,seller_CART-0021_C2504CC,Zap Gráfica e Editora LTDA,C2504CC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0471,1
+,,,,,,,,,,,,seller_CART-0021_C2504CCC,Zap Gráfica e Editora LTDA,C2504CCC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.0454,1
+,,,,,,,,,,,,seller_CART-0021_C2504CCC1,Zap Gráfica e Editora LTDA,C2504CCC1,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.0415,1
+product_CART-0022,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),CART-0022,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0022_CV445C,Zap Gráfica e Editora LTDA,CV445C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),250,0.174,2
+,,,,,,,,,,,,seller_CART-0022_CV445,Zap Gráfica e Editora LTDA,CV445,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),500,0.101,2
+,,,,,,,,,,,,seller_CART-0022_C25441,Zap Gráfica e Editora LTDA,C25441,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),1000,0.062,1
+,,,,,,,,,,,,seller_CART-0022_C254415,Zap Gráfica e Editora LTDA,C254415,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),2000,0.0583,1
+,,,,,,,,,,,,seller_CART-0022_C25441C,Zap Gráfica e Editora LTDA,C25441C,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),3000,0.0552,1
+,,,,,,,,,,,,seller_CART-0022_C25441CC,Zap Gráfica e Editora LTDA,C25441CC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),5000,0.0531,1
+,,,,,,,,,,,,seller_CART-0022_C25441CCC,Zap Gráfica e Editora LTDA,C25441CCC,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),10000,0.0478,1
+,,,,,,,,,,,,seller_CART-0022_C25441CCC1,Zap Gráfica e Editora LTDA,C25441CCC1,CARTÕES DE VISITA Couché 250g Verniz UV Total Colorido Frente e Verso (91 x 51mm),20000,0.045,1
+product_CART-0023,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),CART-0023,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0023_CFHF500,Zap Gráfica e Editora LTDA,CFHF500,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),500,0.374,5
+,,,,,,,,,,,,seller_CART-0023_CFHF1000,Zap Gráfica e Editora LTDA,CFHF1000,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),1000,0.2615,5
+,,,,,,,,,,,,seller_CART-0023_CFHF1000C,Zap Gráfica e Editora LTDA,CFHF1000C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),3000,0.2547,5
+,,,,,,,,,,,,seller_CART-0023_CFHF1000CC,Zap Gráfica e Editora LTDA,CFHF1000CC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),5000,0.2473,5
+,,,,,,,,,,,,seller_CART-0023_CFHF1000C1,Zap Gráfica e Editora LTDA,CFHF1000C1,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),10000,0.2409,5
+,,,,,,,,,,,,seller_CART-0023_CFHF1000C2,Zap Gráfica e Editora LTDA,CFHF1000C2,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),20000,0.214,5
+product_CART-0024,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),CART-0024,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0024_CFHF50C,Zap Gráfica e Editora LTDA,CFHF50C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),50,0.97,2
+,,,,,,,,,,,,seller_CART-0024_CFHF100C,Zap Gráfica e Editora LTDA,CFHF100C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),100,0.715,2
+,,,,,,,,,,,,seller_CART-0024_CFHF250C,Zap Gráfica e Editora LTDA,CFHF250C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),250,0.51,2
+product_CART-0025,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),CART-0025,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0025_CHVL500,Zap Gráfica e Editora LTDA,CHVL500,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),500,0.48,5
+,,,,,,,,,,,,seller_CART-0025_CHVL1000,Zap Gráfica e Editora LTDA,CHVL1000,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),1000,0.2905,5
+,,,,,,,,,,,,seller_CART-0025_CHVL1000C1,Zap Gráfica e Editora LTDA,CHVL1000C1,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),3000,0.266,5
+,,,,,,,,,,,,seller_CART-0025_CHVL1000C2,Zap Gráfica e Editora LTDA,CHVL1000C2,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),5000,0.2447,5
+,,,,,,,,,,,,seller_CART-0025_CHVL1000C3,Zap Gráfica e Editora LTDA,CHVL1000C3,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),10000,0.2382,5
+,,,,,,,,,,,,seller_CART-0025_CHVL1000C4,Zap Gráfica e Editora LTDA,CHVL1000C4,CARTÕES DE VISITA 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (91 x 51mm),20000,0.2158,5
+product_CART-0026,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido (91 x 51mm),CART-0026,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0026_CS4X050C1,Zap Gráfica e Editora LTDA,CS4X050C1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido (91 x 51mm),50,0.59,1
+,,,,,,,,,,,,seller_CART-0026_CS4X0100C1,Zap Gráfica e Editora LTDA,CS4X0100C1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido (91 x 51mm),100,0.415,1
+,,,,,,,,,,,,seller_CART-0026_CS4X0250C1,Zap Gráfica e Editora LTDA,CS4X0250C1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido (91 x 51mm),250,0.266,1
+product_CART-0027,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido Frente e Verso (91 x 51mm),CART-0027,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0027_CS4X450CO1,Zap Gráfica e Editora LTDA,CS4X450CO1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido Frente e Verso (91 x 51mm),50,0.69,1
+,,,,,,,,,,,,seller_CART-0027_CS4X4100C1,Zap Gráfica e Editora LTDA,CS4X4100C1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido Frente e Verso (91 x 51mm),100,0.505,1
+,,,,,,,,,,,,seller_CART-0027_CS4X4250C1,Zap Gráfica e Editora LTDA,CS4X4250C1,CARTÕES DE VISITA Couché 300g Laminação Brilho Colorido Frente e Verso (91 x 51mm),250,0.362,1
+product_CART-0028,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido (91 x 51mm),CART-0028,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0028_POP006C1,Zap Gráfica e Editora LTDA,POP006C1,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0028_POP015C1,Zap Gráfica e Editora LTDA,POP015C1,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido (91 x 51mm),100,0.415,1
+,,,,,,,,,,,,seller_CART-0028_POP015C2,Zap Gráfica e Editora LTDA,POP015C2,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido (91 x 51mm),250,0.278,1
+product_CART-0029,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),CART-0029,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0029_CLFO4100C1,Zap Gráfica e Editora LTDA,CLFO4100C1,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),100,0.685,3
+,,,,,,,,,,,,seller_CART-0029_CLFO4250C1,Zap Gráfica e Editora LTDA,CLFO4250C1,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),250,0.298,3
+,,,,,,,,,,,,seller_CART-0029_CLF500,Zap Gráfica e Editora LTDA,CLF500,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),500,0.158,3
+,,,,,,,,,,,,seller_CART-0029_CLF1000,Zap Gráfica e Editora LTDA,CLF1000,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),1000,0.0985,3
+,,,,,,,,,,,,seller_CART-0029_CLF1000C,Zap Gráfica e Editora LTDA,CLF1000C,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),3000,0.0843,3
+,,,,,,,,,,,,seller_CART-0029_CLF1000CC,Zap Gráfica e Editora LTDA,CLF1000CC,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),5000,0.0783,3
+,,,,,,,,,,,,seller_CART-0029_CLF1000C5,Zap Gráfica e Editora LTDA,CLF1000C5,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),10000,0.077,3
+,,,,,,,,,,,,seller_CART-0029_CLF1000C5C,Zap Gráfica e Editora LTDA,CLF1000C5C,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),20000,0.0745,3
+product_CART-0030,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),CART-0030,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0030_CLFO450C1,Zap Gráfica e Editora LTDA,CLFO450C1,CARTÕES DE VISITA Couché 300g Laminação Fosca Colorido Frente e Verso (91 x 51mm),50,0.69,1
+product_CART-0031,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),CART-0031,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0031_CLFO50C,Zap Gráfica e Editora LTDA,CLFO50C,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),50,0.69,1
+,,,,,,,,,,,,seller_CART-0031_CLFO100C1,Zap Gráfica e Editora LTDA,CLFO100C1,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),100,0.505,1
+,,,,,,,,,,,,seller_CART-0031_CLFO250C1,Zap Gráfica e Editora LTDA,CLFO250C1,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),250,0.35,1
+,,,,,,,,,,,,seller_CART-0031_CLFO500C,Zap Gráfica e Editora LTDA,CLFO500C,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),500,0.3,1
+,,,,,,,,,,,,seller_CART-0031_CLFO1000C,Zap Gráfica e Editora LTDA,CLFO1000C,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido (91 x 51mm),1000,0.2835,1
+product_CART-0032,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),CART-0032,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0032_CLFO450C2,Zap Gráfica e Editora LTDA,CLFO450C2,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),50,0.85,1
+,,,,,,,,,,,,seller_CART-0032_CLFO4100C2,Zap Gráfica e Editora LTDA,CLFO4100C2,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),100,0.675,1
+,,,,,,,,,,,,seller_CART-0032_CLFO4250C2,Zap Gráfica e Editora LTDA,CLFO4250C2,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),250,0.406,1
+,,,,,,,,,,,,seller_CART-0032_CLFO4500C2,Zap Gráfica e Editora LTDA,CLFO4500C2,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),500,0.338,1
+,,,,,,,,,,,,seller_CART-0032_CLFO410002,Zap Gráfica e Editora LTDA,CLFO410002,CARTÕES DE VISITA Couché 300g Laminação Holográfica Colorido Frente e Verso (91 x 51mm),1000,0.2895,1
+product_CART-0033,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),CART-0033,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0033_SOFT00021,Zap Gráfica e Editora LTDA,SOFT00021,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),50,0.63,1
+,,,,,,,,,,,,seller_CART-0033_SOFT00022,Zap Gráfica e Editora LTDA,SOFT00022,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),100,0.425,1
+,,,,,,,,,,,,seller_CART-0033_SOFT00023,Zap Gráfica e Editora LTDA,SOFT00023,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),250,0.25,1
+,,,,,,,,,,,,seller_CART-0033_SOFT00024,Zap Gráfica e Editora LTDA,SOFT00024,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),500,0.222,1
+,,,,,,,,,,,,seller_CART-0033_SOFT00025,Zap Gráfica e Editora LTDA,SOFT00025,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido (91 x 51mm),1000,0.1895,1
+product_CART-0034,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),CART-0034,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0034_SOFT00026,Zap Gráfica e Editora LTDA,SOFT00026,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),50,0.85,1
+,,,,,,,,,,,,seller_CART-0034_SOFT00027,Zap Gráfica e Editora LTDA,SOFT00027,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),100,0.565,1
+,,,,,,,,,,,,seller_CART-0034_SOFT00028,Zap Gráfica e Editora LTDA,SOFT00028,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),250,0.342,1
+,,,,,,,,,,,,seller_CART-0034_SOFT00029,Zap Gráfica e Editora LTDA,SOFT00029,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),500,0.314,1
+,,,,,,,,,,,,seller_CART-0034_SOFT00030,Zap Gráfica e Editora LTDA,SOFT00030,CARTÕES DE VISITA Couché 300g Laminação Soft Touch Colorido Frente e Verso (91 x 51mm),1000,0.2725,1
+product_CART-0035,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),CART-0035,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0035_CH4X0500C,Zap Gráfica e Editora LTDA,CH4X0500C,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),500,0.104,2
+,,,,,,,,,,,,seller_CART-0035_SV1001,Zap Gráfica e Editora LTDA,SV1001,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),1000,0.0605,2
+,,,,,,,,,,,,seller_CART-0035_SV1001C,Zap Gráfica e Editora LTDA,SV1001C,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),2000,0.0532,2
+,,,,,,,,,,,,seller_CART-0035_SV1001CC,Zap Gráfica e Editora LTDA,SV1001CC,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),3000,0.0507,2
+,,,,,,,,,,,,seller_CART-0035_SV1001CCC,Zap Gráfica e Editora LTDA,SV1001CCC,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),5000,0.0485,2
+,,,,,,,,,,,,seller_CART-0035_SV1001CCCC,Zap Gráfica e Editora LTDA,SV1001CCCC,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),10000,0.0459,2
+,,,,,,,,,,,,seller_CART-0035_SV1001CCD,Zap Gráfica e Editora LTDA,SV1001CCD,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),20000,0.044,2
+product_CART-0036,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0036,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0036_CH4X1500C,Zap Gráfica e Editora LTDA,CH4X1500C,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.11,2
+,,,,,,,,,,,,seller_CART-0036_SV1000,Zap Gráfica e Editora LTDA,SV1000,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.0645,2
+,,,,,,,,,,,,seller_CART-0036_SV1000C,Zap Gráfica e Editora LTDA,SV1000C,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),2000,0.0553,2
+,,,,,,,,,,,,seller_CART-0036_SV1000CC,Zap Gráfica e Editora LTDA,SV1000CC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.0523,2
+,,,,,,,,,,,,seller_CART-0036_SV1000CCC,Zap Gráfica e Editora LTDA,SV1000CCC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0501,2
+,,,,,,,,,,,,seller_CART-0036_SV1000CCC2,Zap Gráfica e Editora LTDA,SV1000CCC2,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.0469,2
+,,,,,,,,,,,,seller_CART-0036_SV1000CCC3,Zap Gráfica e Editora LTDA,SV1000CCC3,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.0459,2
+product_CART-0037,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),CART-0037,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0037_CH4X4500C,Zap Gráfica e Editora LTDA,CH4X4500C,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),500,0.114,2
+,,,,,,,,,,,,seller_CART-0037_SV1200,Zap Gráfica e Editora LTDA,SV1200,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),1000,0.0685,2
+,,,,,,,,,,,,seller_CART-0037_SV1200C,Zap Gráfica e Editora LTDA,SV1200C,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),2000,0.0563,2
+,,,,,,,,,,,,seller_CART-0037_SV1200CC,Zap Gráfica e Editora LTDA,SV1200CC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),3000,0.053,2
+,,,,,,,,,,,,seller_CART-0037_SV1200CCC,Zap Gráfica e Editora LTDA,SV1200CCC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),5000,0.0507,2
+,,,,,,,,,,,,seller_CART-0037_SV1200CCC1,Zap Gráfica e Editora LTDA,SV1200CCC1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),10000,0.0478,2
+,,,,,,,,,,,,seller_CART-0037_SV1200CCC2,Zap Gráfica e Editora LTDA,SV1200CCC2,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),20000,0.0462,2
+product_CART-0038,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),CART-0038,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0038_CH1X050C,Zap Gráfica e Editora LTDA,CH1X050C,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),50,0.15,1
+,,,,,,,,,,,,seller_CART-0038_CH1X0100C,Zap Gráfica e Editora LTDA,CH1X0100C,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),100,0.115,1
+,,,,,,,,,,,,seller_CART-0038_CH1X0250C,Zap Gráfica e Editora LTDA,CH1X0250C,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),250,0.082,1
+,,,,,,,,,,,,seller_CART-0038_CH1X0500C,Zap Gráfica e Editora LTDA,CH1X0500C,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),500,0.068,1
+,,,,,,,,,,,,seller_CART-0038_CH1X01000C,Zap Gráfica e Editora LTDA,CH1X01000C,CARTÕES DE VISITA Couché 300g Preto e Branco (91 x 51mm),1000,0.0615,1
+product_CART-0039,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),CART-0039,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0039_CH1X150C,Zap Gráfica e Editora LTDA,CH1X150C,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),50,0.17,1
+,,,,,,,,,,,,seller_CART-0039_CH1X1100C,Zap Gráfica e Editora LTDA,CH1X1100C,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),100,0.135,1
+,,,,,,,,,,,,seller_CART-0039_CH1X1250C,Zap Gráfica e Editora LTDA,CH1X1250C,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),250,0.098,1
+,,,,,,,,,,,,seller_CART-0039_CH1X1500C,Zap Gráfica e Editora LTDA,CH1X1500C,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),500,0.084,1
+,,,,,,,,,,,,seller_CART-0039_CH1X11000C,Zap Gráfica e Editora LTDA,CH1X11000C,CARTÕES DE VISITA Couché 300g Preto e Branco Frente e Verso (91 x 51mm),1000,0.0745,1
+product_CART-0040,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),CART-0040,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0040_CS4X050C2,Zap Gráfica e Editora LTDA,CS4X050C2,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0040_FIDEL1AC,Zap Gráfica e Editora LTDA,FIDEL1AC,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),50,0.51,1
+,,,,,,,,,,,,seller_CART-0040_CS4X0100C2,Zap Gráfica e Editora LTDA,CS4X0100C2,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),100,0.375,1
+,,,,,,,,,,,,seller_CART-0040_FIDEL2AC1,Zap Gráfica e Editora LTDA,FIDEL2AC1,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0040_CS4X0250C2,Zap Gráfica e Editora LTDA,CS4X0250C2,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),250,0.194,1
+,,,,,,,,,,,,seller_CART-0040_FIDEL3AC1,Zap Gráfica e Editora LTDA,FIDEL3AC1,CARTÕES DE VISITA Couché 300g Colorido (91 x 51mm),250,0.202,1
+product_CART-0041,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0041,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0041_CS4X150C1,Zap Gráfica e Editora LTDA,CS4X150C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.55,1
+,,,,,,,,,,,,seller_CART-0041_FIDEL1BC,Zap Gráfica e Editora LTDA,FIDEL1BC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0041_CS4X1100C1,Zap Gráfica e Editora LTDA,CS4X1100C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.395,1
+,,,,,,,,,,,,seller_CART-0041_FIDEL2BC,Zap Gráfica e Editora LTDA,FIDEL2BC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.345,1
+,,,,,,,,,,,,seller_CART-0041_CS4X1250C1,Zap Gráfica e Editora LTDA,CS4X1250C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.206,1
+,,,,,,,,,,,,seller_CART-0041_FIDEL3BC,Zap Gráfica e Editora LTDA,FIDEL3BC,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.218,1
+product_CART-0042,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),CART-0042,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0042_CS4X450C1,Zap Gráfica e Editora LTDA,CS4X450C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),50,0.61,1
+,,,,,,,,,,,,seller_CART-0042_FIDEL1C,Zap Gráfica e Editora LTDA,FIDEL1C,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),50,0.61,1
+,,,,,,,,,,,,seller_CART-0042_CS4X4100C2,Zap Gráfica e Editora LTDA,CS4X4100C2,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),100,0.445,1
+,,,,,,,,,,,,seller_CART-0042_FIDEL2C1,Zap Gráfica e Editora LTDA,FIDEL2C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),100,0.415,1
+,,,,,,,,,,,,seller_CART-0042_CS4X4250C2,Zap Gráfica e Editora LTDA,CS4X4250C2,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),250,0.214,1
+,,,,,,,,,,,,seller_CART-0042_FIDEL3C1,Zap Gráfica e Editora LTDA,FIDEL3C1,CARTÕES DE VISITA Couché 300g Colorido Frente e Verso (91 x 51mm),250,0.266,1
+product_CART-0043,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),CART-0043,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0043_CVL100,Zap Gráfica e Editora LTDA,CVL100,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),100,0.845,3
+,,,,,,,,,,,,seller_CART-0043_CVL250,Zap Gráfica e Editora LTDA,CVL250,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),250,0.346,3
+,,,,,,,,,,,,seller_CART-0043_CVL500,Zap Gráfica e Editora LTDA,CVL500,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),500,0.18,2
+,,,,,,,,,,,,seller_CART-0043_CVL1000,Zap Gráfica e Editora LTDA,CVL1000,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),1000,0.1095,2
+,,,,,,,,,,,,seller_CART-0043_CVL3000,Zap Gráfica e Editora LTDA,CVL3000,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),3000,0.0967,2
+,,,,,,,,,,,,seller_CART-0043_CVL3000C,Zap Gráfica e Editora LTDA,CVL3000C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),5000,0.0813,2
+,,,,,,,,,,,,seller_CART-0043_CVL3000CC,Zap Gráfica e Editora LTDA,CVL3000CC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),10000,0.0712,2
+,,,,,,,,,,,,seller_CART-0043_CVL3000CCC,Zap Gráfica e Editora LTDA,CVL3000CCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),20000,0.0705,2
+product_CART-0044,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),CART-0044,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0044_GVLF4,Zap Gráfica e Editora LTDA,GVLF4,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),500,0.156,4
+,,,,,,,,,,,,seller_CART-0044_GVLF1,Zap Gráfica e Editora LTDA,GVLF1,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),1000,0.0815,3
+,,,,,,,,,,,,seller_CART-0044_GVLF1C,Zap Gráfica e Editora LTDA,GVLF1C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),3000,0.0627,3
+,,,,,,,,,,,,seller_CART-0044_GVLF1CC,Zap Gráfica e Editora LTDA,GVLF1CC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),5000,0.0589,3
+,,,,,,,,,,,,seller_CART-0044_GVLF1CCC,Zap Gráfica e Editora LTDA,GVLF1CCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),10000,0.0476,3
+,,,,,,,,,,,,seller_CART-0044_GVLF1CCCC,Zap Gráfica e Editora LTDA,GVLF1CCCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (91 x 51mm),20000,0.0453,3
+product_CART-0045,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0045,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0045_GVLF5,Zap Gráfica e Editora LTDA,GVLF5,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.152,4
+,,,,,,,,,,,,seller_CART-0045_GVLF2,Zap Gráfica e Editora LTDA,GVLF2,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.0785,3
+,,,,,,,,,,,,seller_CART-0045_GVLF2C,Zap Gráfica e Editora LTDA,GVLF2C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.068,3
+,,,,,,,,,,,,seller_CART-0045_GVLF2CC,Zap Gráfica e Editora LTDA,GVLF2CC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0605,3
+,,,,,,,,,,,,seller_CART-0045_GVLF2CCC,Zap Gráfica e Editora LTDA,GVLF2CCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.0512,3
+,,,,,,,,,,,,seller_CART-0045_GVLF2CCCC,Zap Gráfica e Editora LTDA,GVLF2CCCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.046,3
+product_CART-0046,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),CART-0046,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0046_GVLF6,Zap Gráfica e Editora LTDA,GVLF6,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),500,0.146,4
+,,,,,,,,,,,,seller_CART-0046_GVLF3,Zap Gráfica e Editora LTDA,GVLF3,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),1000,0.0765,3
+,,,,,,,,,,,,seller_CART-0046_GVLF3C,Zap Gráfica e Editora LTDA,GVLF3C,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),3000,0.0633,3
+,,,,,,,,,,,,seller_CART-0046_GVLF3CC,Zap Gráfica e Editora LTDA,GVLF3CC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),5000,0.0593,3
+,,,,,,,,,,,,seller_CART-0046_GVLF3CCC,Zap Gráfica e Editora LTDA,GVLF3CCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),10000,0.0507,3
+,,,,,,,,,,,,seller_CART-0046_GVLF3CCCC,Zap Gráfica e Editora LTDA,GVLF3CCCC,CARTÕES DE VISITA Couché 300g Laminação Fosca + Verniz Localizado Colorido (91 x 51mm),20000,0.048,3
+product_CART-0047,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0047,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0047_CV341500,Zap Gráfica e Editora LTDA,CV341500,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.126,2
+,,,,,,,,,,,,seller_CART-0047_CV411000,Zap Gráfica e Editora LTDA,CV411000,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.0675,2
+,,,,,,,,,,,,seller_CART-0047_CV411000C,Zap Gráfica e Editora LTDA,CV411000C,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),2000,0.0607,2
+,,,,,,,,,,,,seller_CART-0047_CV411000D,Zap Gráfica e Editora LTDA,CV411000D,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.0583,2
+,,,,,,,,,,,,seller_CART-0047_CV411000E,Zap Gráfica e Editora LTDA,CV411000E,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0563,2
+,,,,,,,,,,,,seller_CART-0047_CV411000EC,Zap Gráfica e Editora LTDA,CV411000EC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.0517,2
+,,,,,,,,,,,,seller_CART-0047_CV411000CD,Zap Gráfica e Editora LTDA,CV411000CD,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.043,2
+product_CART-0048,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),CART-0048,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0048_CV40500,Zap Gráfica e Editora LTDA,CV40500,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),500,0.122,2
+,,,,,,,,,,,,seller_CART-0048_CV40100,Zap Gráfica e Editora LTDA,CV40100,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),1000,0.0655,2
+,,,,,,,,,,,,seller_CART-0048_CV40100C,Zap Gráfica e Editora LTDA,CV40100C,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),2000,0.0592,2
+,,,,,,,,,,,,seller_CART-0048_CV40100D,Zap Gráfica e Editora LTDA,CV40100D,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),3000,0.0573,2
+,,,,,,,,,,,,seller_CART-0048_CV40100E,Zap Gráfica e Editora LTDA,CV40100E,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),5000,0.0551,2
+,,,,,,,,,,,,seller_CART-0048_CV40100EC,Zap Gráfica e Editora LTDA,CV40100EC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),10000,0.045,2
+,,,,,,,,,,,,seller_CART-0048_CV40100ECC,Zap Gráfica e Editora LTDA,CV40100ECC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido (91 x 51mm),20000,0.0425,2
+product_CART-0049,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),CART-0049,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0049_CV44500,Zap Gráfica e Editora LTDA,CV44500,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),500,0.14,2
+,,,,,,,,,,,,seller_CART-0049_CV441000,Zap Gráfica e Editora LTDA,CV441000,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),1000,0.0735,2
+,,,,,,,,,,,,seller_CART-0049_CV441000C,Zap Gráfica e Editora LTDA,CV441000C,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),2000,0.0653,2
+,,,,,,,,,,,,seller_CART-0049_CV441000D,Zap Gráfica e Editora LTDA,CV441000D,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),3000,0.064,2
+,,,,,,,,,,,,seller_CART-0049_CV441000E,Zap Gráfica e Editora LTDA,CV441000E,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),5000,0.0617,2
+,,,,,,,,,,,,seller_CART-0049_CV441000EC,Zap Gráfica e Editora LTDA,CV441000EC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),10000,0.0553,2
+,,,,,,,,,,,,seller_CART-0049_CV441000ED,Zap Gráfica e Editora LTDA,CV441000ED,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),20000,0.0502,2
+product_CART-0050,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),CART-0050,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0050_CFV02DCDCC,Zap Gráfica e Editora LTDA,CFV02DCDCC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),500,0.148,2
+,,,,,,,,,,,,seller_CART-0050_CFV02,Zap Gráfica e Editora LTDA,CFV02,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),1000,0.0775,2
+,,,,,,,,,,,,seller_CART-0050_CFV02D,Zap Gráfica e Editora LTDA,CFV02D,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),2000,0.0732,2
+,,,,,,,,,,,,seller_CART-0050_CFV02DC,Zap Gráfica e Editora LTDA,CFV02DC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),3000,0.0677,2
+,,,,,,,,,,,,seller_CART-0050_CFV02DCC,Zap Gráfica e Editora LTDA,CFV02DCC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),5000,0.0631,2
+,,,,,,,,,,,,seller_CART-0050_CFV02DCD,Zap Gráfica e Editora LTDA,CFV02DCD,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),10000,0.0549,2
+,,,,,,,,,,,,seller_CART-0050_CFV02DCDC,Zap Gráfica e Editora LTDA,CFV02DCDC,CARTÕES DE VISITA Couché 300g Verniz UV Total Colorido Frente e Verso (91 x 51mm),20000,0.046,2
+product_CART-0051,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),CART-0051,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0051_CDKR450C,Zap Gráfica e Editora LTDA,CDKR450C,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),50,0.25,1
+,,,,,,,,,,,,seller_CART-0051_CDKR4100C,Zap Gráfica e Editora LTDA,CDKR4100C,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),100,0.145,1
+,,,,,,,,,,,,seller_CART-0051_CDKR4250C,Zap Gráfica e Editora LTDA,CDKR4250C,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),250,0.07,1
+,,,,,,,,,,,,seller_CART-0051_CDKR4500C,Zap Gráfica e Editora LTDA,CDKR4500C,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),500,0.049,1
+,,,,,,,,,,,,seller_CART-0051_CDK4R1000C,Zap Gráfica e Editora LTDA,CDK4R1000C,CARTÕES DE VISITA Kraft 250g Preto e Branco Frente e Verso (91 x 51mm),1000,0.042,1
+product_CART-0052,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),CART-0052,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0052_CDKR50,Zap Gráfica e Editora LTDA,CDKR50,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),50,0.31,1
+,,,,,,,,,,,,seller_CART-0052_CDKR100,Zap Gráfica e Editora LTDA,CDKR100,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),100,0.195,1
+,,,,,,,,,,,,seller_CART-0052_CDKR500,Zap Gráfica e Editora LTDA,CDKR500,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),500,0.091,1
+,,,,,,,,,,,,seller_CART-0052_CDKR1000,Zap Gráfica e Editora LTDA,CDKR1000,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),1000,0.079,1
+product_CART-0053,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),CART-0053,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0053_CDKR50C,Zap Gráfica e Editora LTDA,CDKR50C,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),50,0.23,1
+,,,,,,,,,,,,seller_CART-0053_CDKR100C,Zap Gráfica e Editora LTDA,CDKR100C,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),100,0.135,1
+,,,,,,,,,,,,seller_CART-0053_CDKR250C,Zap Gráfica e Editora LTDA,CDKR250C,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),250,0.066,1
+,,,,,,,,,,,,seller_CART-0053_CDKR500C,Zap Gráfica e Editora LTDA,CDKR500C,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),500,0.047,1
+,,,,,,,,,,,,seller_CART-0053_CDKR1000C,Zap Gráfica e Editora LTDA,CDKR1000C,CARTÕES DE VISITA Kraft 250g Preto e Branco (91 x 51mm),1000,0.034,1
+product_CART-0054,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),CART-0054,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0054_CDKR450,Zap Gráfica e Editora LTDA,CDKR450,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),50,0.37,1
+,,,,,,,,,,,,seller_CART-0054_CDKR4100,Zap Gráfica e Editora LTDA,CDKR4100,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),100,0.245,1
+,,,,,,,,,,,,seller_CART-0054_CDKR4500,Zap Gráfica e Editora LTDA,CDKR4500,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),500,0.135,1
+,,,,,,,,,,,,seller_CART-0054_CDKR41000,Zap Gráfica e Editora LTDA,CDKR41000,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),1000,0.121,1
+product_CART-0055,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),CART-0055,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0055_CDKR50B,Zap Gráfica e Editora LTDA,CDKR50B,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),50,0.31,1
+,,,,,,,,,,,,seller_CART-0055_CDKR100B,Zap Gráfica e Editora LTDA,CDKR100B,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),100,0.205,1
+,,,,,,,,,,,,seller_CART-0055_CDKR250B,Zap Gráfica e Editora LTDA,CDKR250B,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),250,0.126,1
+,,,,,,,,,,,,seller_CART-0055_CDKR500B,Zap Gráfica e Editora LTDA,CDKR500B,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),500,0.101,1
+,,,,,,,,,,,,seller_CART-0055_CDK1000B,Zap Gráfica e Editora LTDA,CDK1000B,CARTÕES DE VISITA Kraft 250g Colorido (91 x 51mm),1000,0.087,1
+product_CART-0056,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),CART-0056,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0056_CDKR450B,Zap Gráfica e Editora LTDA,CDKR450B,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),50,0.37,1
+,,,,,,,,,,,,seller_CART-0056_CDK4100B,Zap Gráfica e Editora LTDA,CDK4100B,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),100,0.255,1
+,,,,,,,,,,,,seller_CART-0056_CDKR4250B,Zap Gráfica e Editora LTDA,CDKR4250B,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),250,0.178,1
+,,,,,,,,,,,,seller_CART-0056_CDKR4500B,Zap Gráfica e Editora LTDA,CDKR4500B,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),500,0.145,1
+,,,,,,,,,,,,seller_CART-0056_CDKR41000C,Zap Gráfica e Editora LTDA,CDKR41000C,CARTÕES DE VISITA Kraft 250g Colorido Frente e Verso (91 x 51mm),1000,0.129,1
+product_CART-0057,CARTÕES DE VISITA Gold Master 300g Colorido (91 x 51mm),CART-0057,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0057_GLD4050,Zap Gráfica e Editora LTDA,GLD4050,CARTÕES DE VISITA Gold Master 300g Colorido (91 x 51mm),48,0.6146,1
+,,,,,,,,,,,,seller_CART-0057_GLD40100,Zap Gráfica e Editora LTDA,GLD40100,CARTÕES DE VISITA Gold Master 300g Colorido (91 x 51mm),96,0.5885,1
+,,,,,,,,,,,,seller_CART-0057_GLD40250,Zap Gráfica e Editora LTDA,GLD40250,CARTÕES DE VISITA Gold Master 300g Colorido (91 x 51mm),240,0.5396,1
+,,,,,,,,,,,,seller_CART-0057_GLD40500,Zap Gráfica e Editora LTDA,GLD40500,CARTÕES DE VISITA Gold Master 300g Colorido (91 x 51mm),480,0.525,1
+product_CART-0058,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0058,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0058_GLD4150,Zap Gráfica e Editora LTDA,GLD4150,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),48,0.6354,1
+,,,,,,,,,,,,seller_CART-0058_GLD41100,Zap Gráfica e Editora LTDA,GLD41100,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),96,0.5677,1
+,,,,,,,,,,,,seller_CART-0058_GLD41250,Zap Gráfica e Editora LTDA,GLD41250,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),240,0.5479,1
+,,,,,,,,,,,,seller_CART-0058_GLD41500,Zap Gráfica e Editora LTDA,GLD41500,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),480,0.5333,1
+product_CART-0059,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso (91 x 51mm),CART-0059,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0059_GLD4450,Zap Gráfica e Editora LTDA,GLD4450,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso (91 x 51mm),48,0.6562,1
+,,,,,,,,,,,,seller_CART-0059_GLD44100,Zap Gráfica e Editora LTDA,GLD44100,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso (91 x 51mm),96,0.6406,1
+,,,,,,,,,,,,seller_CART-0059_GLD44250,Zap Gráfica e Editora LTDA,GLD44250,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso (91 x 51mm),240,0.5729,1
+,,,,,,,,,,,,seller_CART-0059_GLD44500,Zap Gráfica e Editora LTDA,GLD44500,CARTÕES DE VISITA Gold Master 300g Colorido Frente e Verso (91 x 51mm),480,0.5562,1
+product_CART-0060,CARTÕES DE VISITA Metalizado 250g Colorido (91 x 51mm),CART-0060,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0060_MET20,Zap Gráfica e Editora LTDA,MET20,CARTÕES DE VISITA Metalizado 250g Colorido (91 x 51mm),50,0.43,1
+,,,,,,,,,,,,seller_CART-0060_MET1,Zap Gráfica e Editora LTDA,MET1,CARTÕES DE VISITA Metalizado 250g Colorido (91 x 51mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0060_MET4,Zap Gráfica e Editora LTDA,MET4,CARTÕES DE VISITA Metalizado 250g Colorido (91 x 51mm),250,0.246,1
+product_CART-0061,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0061,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0061_MET22,Zap Gráfica e Editora LTDA,MET22,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),50,0.45,1
+,,,,,,,,,,,,seller_CART-0061_MET2,Zap Gráfica e Editora LTDA,MET2,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.345,1
+,,,,,,,,,,,,seller_CART-0061_MET5,Zap Gráfica e Editora LTDA,MET5,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.258,1
+product_CART-0062,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso (91 x 51mm),CART-0062,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0062_MET23,Zap Gráfica e Editora LTDA,MET23,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso (91 x 51mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0062_MET3,Zap Gráfica e Editora LTDA,MET3,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso (91 x 51mm),100,0.395,1
+,,,,,,,,,,,,seller_CART-0062_MET6,Zap Gráfica e Editora LTDA,MET6,CARTÕES DE VISITA Metalizado 250g Colorido Frente e Verso (91 x 51mm),250,0.314,1
+product_CART-0063,CARTÕES DE VISITA Pero Plus 300g Colorido (91 x 51mm),CART-0063,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0063_PRL4050,Zap Gráfica e Editora LTDA,PRL4050,CARTÕES DE VISITA Pero Plus 300g Colorido (91 x 51mm),48,0.7604,1
+,,,,,,,,,,,,seller_CART-0063_PRL40100,Zap Gráfica e Editora LTDA,PRL40100,CARTÕES DE VISITA Pero Plus 300g Colorido (91 x 51mm),96,0.6823,1
+,,,,,,,,,,,,seller_CART-0063_PRL40250,Zap Gráfica e Editora LTDA,PRL40250,CARTÕES DE VISITA Pero Plus 300g Colorido (91 x 51mm),240,0.6562,1
+,,,,,,,,,,,,seller_CART-0063_PRL40500,Zap Gráfica e Editora LTDA,PRL40500,CARTÕES DE VISITA Pero Plus 300g Colorido (91 x 51mm),480,0.6291,1
+product_CART-0064,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0064,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0064_PRL4150,Zap Gráfica e Editora LTDA,PRL4150,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),48,0.7812,1
+,,,,,,,,,,,,seller_CART-0064_PRL41100,Zap Gráfica e Editora LTDA,PRL41100,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),96,0.6927,1
+,,,,,,,,,,,,seller_CART-0064_PRL41250,Zap Gráfica e Editora LTDA,PRL41250,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),240,0.6604,1
+,,,,,,,,,,,,seller_CART-0064_PRL41500,Zap Gráfica e Editora LTDA,PRL41500,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),480,0.6375,1
+product_CART-0065,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso (91 x 51mm),CART-0065,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0065_PRL4450,Zap Gráfica e Editora LTDA,PRL4450,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso (91 x 51mm),48,0.8021,1
+,,,,,,,,,,,,seller_CART-0065_PRL44100,Zap Gráfica e Editora LTDA,PRL44100,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso (91 x 51mm),96,0.724,1
+,,,,,,,,,,,,seller_CART-0065_PRL44250,Zap Gráfica e Editora LTDA,PRL44250,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso (91 x 51mm),240,0.6896,1
+,,,,,,,,,,,,seller_CART-0065_PRL44500,Zap Gráfica e Editora LTDA,PRL44500,CARTÕES DE VISITA Pero Plus 300g Colorido Frente e Verso (91 x 51mm),480,0.6666,1
+product_CART-0066,CARTÕES DE VISITA Silver Lux 300g Colorido (91 x 51mm),CART-0066,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0066_SLV4050,Zap Gráfica e Editora LTDA,SLV4050,CARTÕES DE VISITA Silver Lux 300g Colorido (91 x 51mm),48,0.6562,1
+,,,,,,,,,,,,seller_CART-0066_SLV40100,Zap Gráfica e Editora LTDA,SLV40100,CARTÕES DE VISITA Silver Lux 300g Colorido (91 x 51mm),96,0.5573,1
+,,,,,,,,,,,,seller_CART-0066_SLV40250,Zap Gráfica e Editora LTDA,SLV40250,CARTÕES DE VISITA Silver Lux 300g Colorido (91 x 51mm),240,0.5188,1
+,,,,,,,,,,,,seller_CART-0066_SLV40500,Zap Gráfica e Editora LTDA,SLV40500,CARTÕES DE VISITA Silver Lux 300g Colorido (91 x 51mm),480,0.5083,1
+product_CART-0067,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0067,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0067_SLV4150,Zap Gráfica e Editora LTDA,SLV4150,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),48,0.6354,1
+,,,,,,,,,,,,seller_CART-0067_SLV41100,Zap Gráfica e Editora LTDA,SLV41100,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),96,0.5677,1
+,,,,,,,,,,,,seller_CART-0067_SLV41250,Zap Gráfica e Editora LTDA,SLV41250,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),240,0.5312,1
+,,,,,,,,,,,,seller_CART-0067_SLV41500,Zap Gráfica e Editora LTDA,SLV41500,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso Preto e Branco (91 x 51mm),480,0.5208,1
+product_CART-0068,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso (91 x 51mm),CART-0068,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0068_SLV4450,Zap Gráfica e Editora LTDA,SLV4450,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso (91 x 51mm),48,0.7188,1
+,,,,,,,,,,,,seller_CART-0068_SLV44100,Zap Gráfica e Editora LTDA,SLV44100,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso (91 x 51mm),96,0.6094,1
+,,,,,,,,,,,,seller_CART-0068_SLV44250,Zap Gráfica e Editora LTDA,SLV44250,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso (91 x 51mm),240,0.5729,1
+,,,,,,,,,,,,seller_CART-0068_SLV44500,Zap Gráfica e Editora LTDA,SLV44500,CARTÕES DE VISITA Silver Lux 300g Colorido Frente e Verso (91 x 51mm),480,0.5604,1
+product_CART-0069,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),CART-0069,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0069_PVCTB50,Zap Gráfica e Editora LTDA,PVCTB50,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),50,0.81,1
+,,,,,,,,,,,,seller_CART-0069_PVCTB100,Zap Gráfica e Editora LTDA,PVCTB100,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),100,0.745,1
+,,,,,,,,,,,,seller_CART-0069_PVCTB250,Zap Gráfica e Editora LTDA,PVCTB250,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),250,0.66,1
+,,,,,,,,,,,,seller_CART-0069_PVCTB500,Zap Gráfica e Editora LTDA,PVCTB500,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),500,0.373,1
+,,,,,,,,,,,,seller_CART-0069_PVCTB1000,Zap Gráfica e Editora LTDA,PVCTB1000,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),1000,0.316,1
+product_CART-0070,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),CART-0070,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0070_PVCT50,Zap Gráfica e Editora LTDA,PVCT50,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),50,0.67,1
+,,,,,,,,,,,,seller_CART-0070_PVCT100,Zap Gráfica e Editora LTDA,PVCT100,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),100,0.665,1
+,,,,,,,,,,,,seller_CART-0070_PVCT250,Zap Gráfica e Editora LTDA,PVCT250,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),250,0.612,1
+,,,,,,,,,,,,seller_CART-0070_PVCT500,Zap Gráfica e Editora LTDA,PVCT500,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),500,0.339,1
+,,,,,,,,,,,,seller_CART-0070_PVCT1000,Zap Gráfica e Editora LTDA,PVCT1000,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),1000,0.327,1
+product_CART-0071,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),CART-0071,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0071_PVCB011,Zap Gráfica e Editora LTDA,PVCB011,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),50,1.21,1
+,,,,,,,,,,,,seller_CART-0071_PVCB012,Zap Gráfica e Editora LTDA,PVCB012,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),100,0.855,1
+,,,,,,,,,,,,seller_CART-0071_PVCB013,Zap Gráfica e Editora LTDA,PVCB013,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),250,0.456,1
+,,,,,,,,,,,,seller_CART-0071_PVCB014,Zap Gráfica e Editora LTDA,PVCB014,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),500,0.393,1
+,,,,,,,,,,,,seller_CART-0071_PVCB015,Zap Gráfica e Editora LTDA,PVCB015,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),1000,0.384,1
+product_CART-0072,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),CART-0072,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0072_PVC011,Zap Gráfica e Editora LTDA,PVC011,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),50,0.81,1
+product_CART-0073,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),CART-0073,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0073_PVC012,Zap Gráfica e Editora LTDA,PVC012,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),100,0.655,1
+,,,,,,,,,,,,seller_CART-0073_PVC013,Zap Gráfica e Editora LTDA,PVC013,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),250,0.38,1
+,,,,,,,,,,,,seller_CART-0073_PVC014,Zap Gráfica e Editora LTDA,PVC014,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),500,0.323,1
+,,,,,,,,,,,,seller_CART-0073_PVC015,Zap Gráfica e Editora LTDA,PVC015,CARTÕES DE VISITA PVC 30g Colorido (91 x 53mm),1000,0.315,1
+product_CART-0074,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),CART-0074,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0074_PVC001C,Zap Gráfica e Editora LTDA,PVC001C,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),60,0.525,1
+,,,,,,,,,,,,seller_CART-0074_PVC002C,Zap Gráfica e Editora LTDA,PVC002C,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),120,0.4458,1
+product_CART-0075,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),CART-0075,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0075_PVC004C,Zap Gráfica e Editora LTDA,PVC004C,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),60,0.575,1
+,,,,,,,,,,,,seller_CART-0075_PVC005C,Zap Gráfica e Editora LTDA,PVC005C,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),120,0.4875,1
+product_CART-0076,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),CART-0076,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0076_PVCC1,Zap Gráfica e Editora LTDA,PVCC1,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),30,1.2167,2
+,,,,,,,,,,,,seller_CART-0076_PVCC4,Zap Gráfica e Editora LTDA,PVCC4,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),60,1.0917,2
+,,,,,,,,,,,,seller_CART-0076_PVCC7,Zap Gráfica e Editora LTDA,PVCC7,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),90,1.0056,2
+,,,,,,,,,,,,seller_CART-0076_PVCC10,Zap Gráfica e Editora LTDA,PVCC10,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),270,0.9629,2
+,,,,,,,,,,,,seller_CART-0076_PVCC13,Zap Gráfica e Editora LTDA,PVCC13,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),510,0.8568,2
+,,,,,,,,,,,,seller_CART-0076_PVCC16,Zap Gráfica e Editora LTDA,PVCC16,CARTÕES DE VISITA PVC 50g Colorido (91 x 53mm),1020,0.7569,2
+product_CART-0077,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),CART-0077,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0077_PVCC2,Zap Gráfica e Editora LTDA,PVCC2,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),30,1.2833,2
+,,,,,,,,,,,,seller_CART-0077_PVCC5,Zap Gráfica e Editora LTDA,PVCC5,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),60,1.1417,2
+,,,,,,,,,,,,seller_CART-0077_PVCC8,Zap Gráfica e Editora LTDA,PVCC8,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),90,1.0611,2
+,,,,,,,,,,,,seller_CART-0077_PVCC11,Zap Gráfica e Editora LTDA,PVCC11,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),270,1.0111,2
+,,,,,,,,,,,,seller_CART-0077_PVCC14,Zap Gráfica e Editora LTDA,PVCC14,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),510,0.9294,2
+,,,,,,,,,,,,seller_CART-0077_PVCC17,Zap Gráfica e Editora LTDA,PVCC17,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso Preto e Branco (91 x 53mm),1020,0.8088,2
+product_CART-0078,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),CART-0078,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0078_PVCC3,Zap Gráfica e Editora LTDA,PVCC3,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),30,1.3167,2
+,,,,,,,,,,,,seller_CART-0078_PVCC6,Zap Gráfica e Editora LTDA,PVCC6,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),60,1.1917,2
+,,,,,,,,,,,,seller_CART-0078_PVCC9,Zap Gráfica e Editora LTDA,PVCC9,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),90,1.1278,2
+,,,,,,,,,,,,seller_CART-0078_PVCC12,Zap Gráfica e Editora LTDA,PVCC12,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),270,1.0592,2
+,,,,,,,,,,,,seller_CART-0078_PVCC15,Zap Gráfica e Editora LTDA,PVCC15,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),510,0.949,2
+,,,,,,,,,,,,seller_CART-0078_PVCC18,Zap Gráfica e Editora LTDA,PVCC18,CARTÕES DE VISITA PVC 50g Colorido Frente e Verso (91 x 53mm),1020,0.8353,2
+product_CART-0079,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),CART-0079,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0079_PVCC22,Zap Gráfica e Editora LTDA,PVCC22,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),30,1.3167,2
+,,,,,,,,,,,,seller_CART-0079_PVCC25,Zap Gráfica e Editora LTDA,PVCC25,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),60,1.0917,2
+,,,,,,,,,,,,seller_CART-0079_PVCC28,Zap Gráfica e Editora LTDA,PVCC28,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),100,1.115,2
+,,,,,,,,,,,,seller_CART-0079_PVCC31,Zap Gráfica e Editora LTDA,PVCC31,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),250,0.988,2
+,,,,,,,,,,,,seller_CART-0079_PVCC34,Zap Gráfica e Editora LTDA,PVCC34,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),500,0.937,2
+,,,,,,,,,,,,seller_CART-0079_PVCC37,Zap Gráfica e Editora LTDA,PVCC37,CARTÕES DE VISITA PVC 75g Colorido (91 x 53mm),1000,0.882,2
+product_CART-0080,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),CART-0080,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0080_PVCC23,Zap Gráfica e Editora LTDA,PVCC23,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),30,1.3167,2
+,,,,,,,,,,,,seller_CART-0080_PVCC26,Zap Gráfica e Editora LTDA,PVCC26,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),60,1.2083,2
+,,,,,,,,,,,,seller_CART-0080_PVCC29,Zap Gráfica e Editora LTDA,PVCC29,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),100,1.175,2
+,,,,,,,,,,,,seller_CART-0080_PVCC32,Zap Gráfica e Editora LTDA,PVCC32,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),250,1.088,2
+,,,,,,,,,,,,seller_CART-0080_PVCC35,Zap Gráfica e Editora LTDA,PVCC35,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),500,1.041,2
+,,,,,,,,,,,,seller_CART-0080_PVCC38,Zap Gráfica e Editora LTDA,PVCC38,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso Preto e Branco (91 x 53mm),1000,0.982,2
+product_CART-0081,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),CART-0081,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0081_PVCC24,Zap Gráfica e Editora LTDA,PVCC24,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),30,1.4167,2
+,,,,,,,,,,,,seller_CART-0081_PVCC27,Zap Gráfica e Editora LTDA,PVCC27,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),60,1.3083,2
+,,,,,,,,,,,,seller_CART-0081_PVCC30,Zap Gráfica e Editora LTDA,PVCC30,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),100,1.225,2
+,,,,,,,,,,,,seller_CART-0081_PVCC33,Zap Gráfica e Editora LTDA,PVCC33,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),250,1.156,2
+,,,,,,,,,,,,seller_CART-0081_PVCC36,Zap Gráfica e Editora LTDA,PVCC36,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),500,1.123,2
+,,,,,,,,,,,,seller_CART-0081_PVCC39,Zap Gráfica e Editora LTDA,PVCC39,CARTÕES DE VISITA PVC 75g Colorido Frente e Verso (91 x 53mm),1000,1.078,2
+product_CART-0082,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso (91 x 51mm),CART-0082,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0082_CR44500,Zap Gráfica e Editora LTDA,CR44500,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso (91 x 51mm),500,0.137,1
+product_CART-0083,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0083,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0083_CR4X1100,Zap Gráfica e Editora LTDA,CR4X1100,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.245,1
+,,,,,,,,,,,,seller_CART-0083_CR4X1250,Zap Gráfica e Editora LTDA,CR4X1250,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.194,1
+,,,,,,,,,,,,seller_CART-0083_CR41500,Zap Gráfica e Editora LTDA,CR41500,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.129,1
+product_CART-0084,CARTÕES DE VISITA Reciclato 240g Colorido (91 x 51mm),CART-0084,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0084_CR4X0100,Zap Gráfica e Editora LTDA,CR4X0100,CARTÕES DE VISITA Reciclato 240g Colorido (91 x 51mm),100,0.205,1
+,,,,,,,,,,,,seller_CART-0084_CR4X0250,Zap Gráfica e Editora LTDA,CR4X0250,CARTÕES DE VISITA Reciclato 240g Colorido (91 x 51mm),250,0.178,1
+,,,,,,,,,,,,seller_CART-0084_CR4X0500,Zap Gráfica e Editora LTDA,CR4X0500,CARTÕES DE VISITA Reciclato 240g Colorido (91 x 51mm),500,0.121,1
+product_CART-0085,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso (91 x 51mm),CART-0085,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0085_CR4X4100,Zap Gráfica e Editora LTDA,CR4X4100,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso (91 x 51mm),100,0.275,1
+,,,,,,,,,,,,seller_CART-0085_CR4X4250,Zap Gráfica e Editora LTDA,CR4X4250,CARTÕES DE VISITA Reciclato 240g Colorido Frente e Verso (91 x 51mm),250,0.218,1
+product_CART-0086,CARTÕES DE VISITA Supremo 255g Colorido (91 x 51mm),CART-0086,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0086_SP40100,Zap Gráfica e Editora LTDA,SP40100,CARTÕES DE VISITA Supremo 255g Colorido (91 x 51mm),100,0.195,1
+,,,,,,,,,,,,seller_CART-0086_SP40250,Zap Gráfica e Editora LTDA,SP40250,CARTÕES DE VISITA Supremo 255g Colorido (91 x 51mm),250,0.118,1
+product_CART-0087,CARTÕES DE VISITA Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0087,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0087_SP41100,Zap Gráfica e Editora LTDA,SP41100,CARTÕES DE VISITA Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.205,1
+,,,,,,,,,,,,seller_CART-0087_SP41250,Zap Gráfica e Editora LTDA,SP41250,CARTÕES DE VISITA Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.13,1
+product_CART-0088,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),CART-0088,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0088_SP40500C,Zap Gráfica e Editora LTDA,SP40500C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),500,0.057,2
+,,,,,,,,,,,,seller_CART-0088_SP40500C1,Zap Gráfica e Editora LTDA,SP40500C1,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),1000,0.0465,2
+,,,,,,,,,,,,seller_CART-0088_SP40500C1C,Zap Gráfica e Editora LTDA,SP40500C1C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),3000,0.0405,2
+,,,,,,,,,,,,seller_CART-0088_SP40500C2C,Zap Gráfica e Editora LTDA,SP40500C2C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),5000,0.0383,2
+,,,,,,,,,,,,seller_CART-0088_SP40500C3C,Zap Gráfica e Editora LTDA,SP40500C3C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),10000,0.0365,2
+,,,,,,,,,,,,seller_CART-0088_SP40500C4C,Zap Gráfica e Editora LTDA,SP40500C4C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido (91 x 51mm),20000,0.0346,2
+product_CART-0089,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0089,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0089_SP41500C,Zap Gráfica e Editora LTDA,SP41500C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.059,2
+,,,,,,,,,,,,seller_CART-0089_SP41500C1,Zap Gráfica e Editora LTDA,SP41500C1,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.0485,2
+,,,,,,,,,,,,seller_CART-0089_SP41500C1C,Zap Gráfica e Editora LTDA,SP41500C1C,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.0432,2
+,,,,,,,,,,,,seller_CART-0089_SP41500C2D,Zap Gráfica e Editora LTDA,SP41500C2D,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0411,2
+,,,,,,,,,,,,seller_CART-0089_SP41500C3D,Zap Gráfica e Editora LTDA,SP41500C3D,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.0393,2
+,,,,,,,,,,,,seller_CART-0089_SP41500C4D,Zap Gráfica e Editora LTDA,SP41500C4D,CARTÕES DE VISITA Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.0373,2
+product_CART-0090,CARTÕES DE VISITA Supremo 305g Colorido (91 x 51mm),CART-0090,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0090_SP40100C,Zap Gráfica e Editora LTDA,SP40100C,CARTÕES DE VISITA Supremo 305g Colorido (91 x 51mm),100,0.205,1
+,,,,,,,,,,,,seller_CART-0090_SP40250C,Zap Gráfica e Editora LTDA,SP40250C,CARTÕES DE VISITA Supremo 305g Colorido (91 x 51mm),250,0.126,1
+,,,,,,,,,,,,seller_CART-0090_SP4025A,Zap Gráfica e Editora LTDA,SP4025A,CARTÕES DE VISITA Supremo 305g Colorido (91 x 51mm),500,0.104,1
+,,,,,,,,,,,,seller_CART-0090_SP4025AA,Zap Gráfica e Editora LTDA,SP4025AA,CARTÕES DE VISITA Supremo 305g Colorido (91 x 51mm),1000,0.0915,1
+product_CART-0091,CARTÕES DE VISITA Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0091,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0091_SP41100C,Zap Gráfica e Editora LTDA,SP41100C,CARTÕES DE VISITA Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 51mm),100,0.215,1
+,,,,,,,,,,,,seller_CART-0091_SP41250C,Zap Gráfica e Editora LTDA,SP41250C,CARTÕES DE VISITA Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 51mm),250,0.138,1
+,,,,,,,,,,,,seller_CART-0091_SP44250CA,Zap Gráfica e Editora LTDA,SP44250CA,CARTÕES DE VISITA Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.114,1
+,,,,,,,,,,,,seller_CART-0091_SP41250A,Zap Gráfica e Editora LTDA,SP41250A,CARTÕES DE VISITA Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.1015,1
+product_CART-0092,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),CART-0092,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0092_SP40500C2,Zap Gráfica e Editora LTDA,SP40500C2,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),500,0.058,4
+,,,,,,,,,,,,seller_CART-0092_SP40500C3,Zap Gráfica e Editora LTDA,SP40500C3,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),1000,0.0525,4
+,,,,,,,,,,,,seller_CART-0092_SP40500C4,Zap Gráfica e Editora LTDA,SP40500C4,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),3000,0.0463,4
+,,,,,,,,,,,,seller_CART-0092_SP40500C5,Zap Gráfica e Editora LTDA,SP40500C5,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),5000,0.0443,4
+,,,,,,,,,,,,seller_CART-0092_SP40500C6,Zap Gráfica e Editora LTDA,SP40500C6,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),10000,0.0425,4
+,,,,,,,,,,,,seller_CART-0092_SP40500C7,Zap Gráfica e Editora LTDA,SP40500C7,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido (91 x 51mm),20000,0.0406,4
+product_CART-0093,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),CART-0093,CARTÕES DE VISITA,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0093_SP41500C2,Zap Gráfica e Editora LTDA,SP41500C2,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),500,0.064,4
+,,,,,,,,,,,,seller_CART-0093_SP41500C3,Zap Gráfica e Editora LTDA,SP41500C3,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),1000,0.0545,4
+,,,,,,,,,,,,seller_CART-0093_SP41500C4C,Zap Gráfica e Editora LTDA,SP41500C4C,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),3000,0.048,4
+,,,,,,,,,,,,seller_CART-0093_SP41500C5C,Zap Gráfica e Editora LTDA,SP41500C5C,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),5000,0.0459,4
+,,,,,,,,,,,,seller_CART-0093_SP41500C6C,Zap Gráfica e Editora LTDA,SP41500C6C,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),10000,0.044,4
+,,,,,,,,,,,,seller_CART-0093_SP41500C7C,Zap Gráfica e Editora LTDA,SP41500C7C,CARTÕES DE VISITA Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (91 x 51mm),20000,0.0422,4
+product_CART-0196,CARTÕES DUPLO Couché 250g Colorido (91 x 102mm),CART-0196,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0196_CDD4050,Zap Gráfica e Editora LTDA,CDD4050,CARTÕES DUPLO Couché 250g Colorido (91 x 102mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0196_CDD40100,Zap Gráfica e Editora LTDA,CDD40100,CARTÕES DUPLO Couché 250g Colorido (91 x 102mm),100,0.335,1
+,,,,,,,,,,,,seller_CART-0196_CDD40250,Zap Gráfica e Editora LTDA,CDD40250,CARTÕES DUPLO Couché 250g Colorido (91 x 102mm),250,0.278,1
+product_CART-0197,CARTÕES DUPLO Couché 250g Colorido Frente e Verso Preto e Branco (91 x 102mm),CART-0197,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0197_CDD4150,Zap Gráfica e Editora LTDA,CDD4150,CARTÕES DUPLO Couché 250g Colorido Frente e Verso Preto e Branco (91 x 102mm),50,0.63,1
+,,,,,,,,,,,,seller_CART-0197_CDD41100,Zap Gráfica e Editora LTDA,CDD41100,CARTÕES DUPLO Couché 250g Colorido Frente e Verso Preto e Branco (91 x 102mm),100,0.435,1
+,,,,,,,,,,,,seller_CART-0197_CDD41250,Zap Gráfica e Editora LTDA,CDD41250,CARTÕES DUPLO Couché 250g Colorido Frente e Verso Preto e Branco (91 x 102mm),250,0.354,1
+product_CART-0198,CARTÕES DUPLO Couché 250g Colorido Frente e Verso (91 x 102mm),CART-0198,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0198_CDD4450,Zap Gráfica e Editora LTDA,CDD4450,CARTÕES DUPLO Couché 250g Colorido Frente e Verso (91 x 102mm),50,0.73,1
+,,,,,,,,,,,,seller_CART-0198_CDD44100,Zap Gráfica e Editora LTDA,CDD44100,CARTÕES DUPLO Couché 250g Colorido Frente e Verso (91 x 102mm),100,0.505,1
+,,,,,,,,,,,,seller_CART-0198_CDD44250,Zap Gráfica e Editora LTDA,CDD44250,CARTÕES DUPLO Couché 250g Colorido Frente e Verso (91 x 102mm),250,0.426,1
+product_CART-0199,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),CART-0199,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0199_CD2540,Zap Gráfica e Editora LTDA,CD2540,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),500,0.134,2
+,,,,,,,,,,,,seller_CART-0199_CD25001,Zap Gráfica e Editora LTDA,CD25001,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),1000,0.093,1
+,,,,,,,,,,,,seller_CART-0199_CD25001C,Zap Gráfica e Editora LTDA,CD25001C,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),2000,0.09,1
+,,,,,,,,,,,,seller_CART-0199_CD25001CC,Zap Gráfica e Editora LTDA,CD25001CC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),3000,0.088,1
+,,,,,,,,,,,,seller_CART-0199_CD25001CCC,Zap Gráfica e Editora LTDA,CD25001CCC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),5000,0.086,1
+,,,,,,,,,,,,seller_CART-0199_CD25001CC1,Zap Gráfica e Editora LTDA,CD25001CC1,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),10000,0.072,1
+,,,,,,,,,,,,seller_CART-0199_CD25001CC2,Zap Gráfica e Editora LTDA,CD25001CC2,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido (90 x 98mm),20000,0.0692,1
+product_CALE-0024,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),CALE-0024,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0024_CD2541,Zap Gráfica e Editora LTDA,CD2541,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),500,0.14,2
+,,,,,,,,,,,,seller_CALE-0024_CD25011,Zap Gráfica e Editora LTDA,CD25011,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),1000,0.1,1
+,,,,,,,,,,,,seller_CALE-0024_CD250111C,Zap Gráfica e Editora LTDA,CD250111C,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),2000,0.095,1
+,,,,,,,,,,,,seller_CALE-0024_CD250111CC,Zap Gráfica e Editora LTDA,CD250111CC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),3000,0.093,1
+,,,,,,,,,,,,seller_CALE-0024_CD250112CC,Zap Gráfica e Editora LTDA,CD250112CC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),5000,0.0912,1
+,,,,,,,,,,,,seller_CALE-0024_CD250112C9,Zap Gráfica e Editora LTDA,CD250112C9,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),10000,0.0814,1
+,,,,,,,,,,,,seller_CALE-0024_CD250112C8,Zap Gráfica e Editora LTDA,CD250112C8,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),20000,0.0745,1
+product_CALE-0025,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),CALE-0025,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0025_CD2540C,Zap Gráfica e Editora LTDA,CD2540C,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),500,0.164,2
+,,,,,,,,,,,,seller_CALE-0025_CD25011C,Zap Gráfica e Editora LTDA,CD25011C,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),1000,0.112,1
+,,,,,,,,,,,,seller_CALE-0025_CD25011CC,Zap Gráfica e Editora LTDA,CD25011CC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),2000,0.1075,1
+,,,,,,,,,,,,seller_CALE-0025_CD25011CCC,Zap Gráfica e Editora LTDA,CD25011CCC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),3000,0.105,1
+,,,,,,,,,,,,seller_CALE-0025_CD25012CCC,Zap Gráfica e Editora LTDA,CD25012CCC,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),5000,0.1032,1
+,,,,,,,,,,,,seller_CALE-0025_CD25012CCJ,Zap Gráfica e Editora LTDA,CD25012CCJ,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),10000,0.092,1
+,,,,,,,,,,,,seller_CALE-0025_CD25012CCK,Zap Gráfica e Editora LTDA,CD25012CCK,CARTÕES DUPLO Couché 250g Verniz UV Total Colorido Frente e Verso (90 x 98mm),20000,0.0805,1
+product_CART-0200,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),CART-0200,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0200_CDH500,Zap Gráfica e Editora LTDA,CDH500,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),500,0.603,5
+,,,,,,,,,,,,seller_CART-0200_CDH1000,Zap Gráfica e Editora LTDA,CDH1000,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),1000,0.3855,5
+,,,,,,,,,,,,seller_CART-0200_CDH1000C,Zap Gráfica e Editora LTDA,CDH1000C,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),3000,0.374,5
+,,,,,,,,,,,,seller_CART-0200_CDH1000CC,Zap Gráfica e Editora LTDA,CDH1000CC,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),5000,0.3637,5
+,,,,,,,,,,,,seller_CART-0200_CDH1000CCC,Zap Gráfica e Editora LTDA,CDH1000CCC,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),10000,0.3542,5
+,,,,,,,,,,,,seller_CART-0200_CDH1000CCR,Zap Gráfica e Editora LTDA,CDH1000CCR,CARTÕES DUPLO Couché 300g Laminação Fosca + Hotstamping Colorido Frente e Verso (90 x 98mm),20000,0.3449,5
+product_CALE-0027,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),CALE-0027,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0027_1609,Zap Gráfica e Editora LTDA,1609,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),500,0.285,2
+,,,,,,,,,,,,seller_CALE-0027_1603,Zap Gráfica e Editora LTDA,1603,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),1000,0.1755,2
+,,,,,,,,,,,,seller_CALE-0027_1603C,Zap Gráfica e Editora LTDA,1603C,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),3000,0.1443,2
+,,,,,,,,,,,,seller_CALE-0027_1603CC,Zap Gráfica e Editora LTDA,1603CC,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),5000,0.1355,2
+,,,,,,,,,,,,seller_CALE-0027_1603CCC,Zap Gráfica e Editora LTDA,1603CCC,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),10000,0.1124,2
+,,,,,,,,,,,,seller_CALE-0027_1603CCCC,Zap Gráfica e Editora LTDA,1603CCCC,CARTÕES DUPLO Couché 300g Laminação Fosca Colorido Frente e Verso (90 x 98mm),20000,0.0967,2
+product_CART-0201,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),CART-0201,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0201_SV1600,Zap Gráfica e Editora LTDA,SV1600,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),1000,0.1255,2
+,,,,,,,,,,,,seller_CART-0201_SV1600C,Zap Gráfica e Editora LTDA,SV1600C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),2000,0.115,2
+,,,,,,,,,,,,seller_CART-0201_SV1600CC,Zap Gráfica e Editora LTDA,SV1600CC,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),3000,0.109,2
+,,,,,,,,,,,,seller_CART-0201_SV1600CCC,Zap Gráfica e Editora LTDA,SV1600CCC,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),5000,0.1051,2
+,,,,,,,,,,,,seller_CART-0201_SV1600CCCC,Zap Gráfica e Editora LTDA,SV1600CCCC,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),10000,0.0924,2
+,,,,,,,,,,,,seller_CART-0201_SV1600CCC1,Zap Gráfica e Editora LTDA,SV1600CCC1,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (90 x 98mm),20000,0.0873,2
+product_CART-0202,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),CART-0202,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0202_SV1602CCC3,Zap Gráfica e Editora LTDA,SV1602CCC3,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),500,0.203,2
+,,,,,,,,,,,,seller_CART-0202_SV1602,Zap Gráfica e Editora LTDA,SV1602,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),1000,0.1435,2
+,,,,,,,,,,,,seller_CART-0202_SV1602C,Zap Gráfica e Editora LTDA,SV1602C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),2000,0.1245,2
+,,,,,,,,,,,,seller_CART-0202_SV1602CC,Zap Gráfica e Editora LTDA,SV1602CC,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),3000,0.122,2
+,,,,,,,,,,,,seller_CART-0202_SV1602CCC,Zap Gráfica e Editora LTDA,SV1602CCC,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),5000,0.1193,2
+,,,,,,,,,,,,seller_CART-0202_SV1602CCC1,Zap Gráfica e Editora LTDA,SV1602CCC1,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),10000,0.1023,2
+,,,,,,,,,,,,seller_CART-0202_SV1602CCC2,Zap Gráfica e Editora LTDA,SV1602CCC2,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (90 x 98mm),20000,0.0973,2
+product_CART-0203,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),CART-0203,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0203_SV1608,Zap Gráfica e Editora LTDA,SV1608,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),1000,0.1195,2
+,,,,,,,,,,,,seller_CART-0203_SV1608C,Zap Gráfica e Editora LTDA,SV1608C,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),2000,0.109,2
+,,,,,,,,,,,,seller_CART-0203_SV1608CC,Zap Gráfica e Editora LTDA,SV1608CC,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),3000,0.1053,2
+,,,,,,,,,,,,seller_CART-0203_SV1608CCC,Zap Gráfica e Editora LTDA,SV1608CCC,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),5000,0.0993,2
+,,,,,,,,,,,,seller_CART-0203_SV1608CCC1,Zap Gráfica e Editora LTDA,SV1608CCC1,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),10000,0.0927,2
+,,,,,,,,,,,,seller_CART-0203_SV1608CCC2,Zap Gráfica e Editora LTDA,SV1608CCC2,CARTÕES DUPLO Couché 300g Colorido (90 x 98mm),20000,0.0895,2
+product_CART-0204,CARTÕES DUPLO Couché 300g Colorido (91 x 102mm),CART-0204,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0204_CDD4050C,Zap Gráfica e Editora LTDA,CDD4050C,CARTÕES DUPLO Couché 300g Colorido (91 x 102mm),50,0.69,1
+,,,,,,,,,,,,seller_CART-0204_CDD40100C,Zap Gráfica e Editora LTDA,CDD40100C,CARTÕES DUPLO Couché 300g Colorido (91 x 102mm),100,0.435,1
+,,,,,,,,,,,,seller_CART-0204_CDD40250C1,Zap Gráfica e Editora LTDA,CDD40250C1,CARTÕES DUPLO Couché 300g Colorido (91 x 102mm),250,0.252,1
+product_CART-0205,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (91 x 102mm),CART-0205,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0205_CDD4150C,Zap Gráfica e Editora LTDA,CDD4150C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (91 x 102mm),50,0.73,1
+,,,,,,,,,,,,seller_CART-0205_CDD41100C,Zap Gráfica e Editora LTDA,CDD41100C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (91 x 102mm),100,0.465,1
+,,,,,,,,,,,,seller_CART-0205_CDD41250C1,Zap Gráfica e Editora LTDA,CDD41250C1,CARTÕES DUPLO Couché 300g Colorido Frente e Verso Preto e Branco (91 x 102mm),250,0.268,1
+product_CART-0206,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (91 x 102mm),CART-0206,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0206_CDD4450C,Zap Gráfica e Editora LTDA,CDD4450C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (91 x 102mm),50,0.81,1
+,,,,,,,,,,,,seller_CART-0206_CDD44100C,Zap Gráfica e Editora LTDA,CDD44100C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (91 x 102mm),100,0.535,1
+,,,,,,,,,,,,seller_CART-0206_CDD44250C,Zap Gráfica e Editora LTDA,CDD44250C,CARTÕES DUPLO Couché 300g Colorido Frente e Verso (91 x 102mm),250,0.348,1
+product_CALE-0026,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),CALE-0026,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0026_1606,Zap Gráfica e Editora LTDA,1606,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),500,0.331,2
+,,,,,,,,,,,,seller_CALE-0026_1604,Zap Gráfica e Editora LTDA,1604,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),1000,0.2035,2
+,,,,,,,,,,,,seller_CALE-0026_1604C,Zap Gráfica e Editora LTDA,1604C,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),3000,0.1823,2
+,,,,,,,,,,,,seller_CALE-0026_1604CC,Zap Gráfica e Editora LTDA,1604CC,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),5000,0.1723,2
+,,,,,,,,,,,,seller_CALE-0026_1604CCC,Zap Gráfica e Editora LTDA,1604CCC,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),10000,0.1623,2
+,,,,,,,,,,,,seller_CALE-0026_1604CCCC,Zap Gráfica e Editora LTDA,1604CCCC,CARTÕES DUPLO Couché 300g Laminação Fosca + Verniz Localizado Colorido Frente e Verso (90 x 98mm),20000,0.1523,2
+product_CALE-0031,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),CALE-0031,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0031_1601,Zap Gráfica e Editora LTDA,1601,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),500,0.219,2
+,,,,,,,,,,,,seller_CALE-0031_1600,Zap Gráfica e Editora LTDA,1600,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),1000,0.1245,2
+,,,,,,,,,,,,seller_CALE-0031_1600C,Zap Gráfica e Editora LTDA,1600C,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),2000,0.113,2
+,,,,,,,,,,,,seller_CALE-0031_1600D,Zap Gráfica e Editora LTDA,1600D,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),3000,0.109,2
+,,,,,,,,,,,,seller_CALE-0031_1600E,Zap Gráfica e Editora LTDA,1600E,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),5000,0.1037,2
+,,,,,,,,,,,,seller_CALE-0031_1600EC,Zap Gráfica e Editora LTDA,1600EC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),10000,0.0903,2
+,,,,,,,,,,,,seller_CALE-0031_1600ECC,Zap Gráfica e Editora LTDA,1600ECC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),20000,0.0816,2
+product_CALE-0030,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),CALE-0030,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CALE-0030_1602A,Zap Gráfica e Editora LTDA,1602A,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),500,0.253,2
+,,,,,,,,,,,,seller_CALE-0030_1602,Zap Gráfica e Editora LTDA,1602,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),1000,0.1305,2
+,,,,,,,,,,,,seller_CALE-0030_1602C,Zap Gráfica e Editora LTDA,1602C,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),2000,0.124,2
+,,,,,,,,,,,,seller_CALE-0030_1602D,Zap Gráfica e Editora LTDA,1602D,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),3000,0.1123,2
+,,,,,,,,,,,,seller_CALE-0030_1602E,Zap Gráfica e Editora LTDA,1602E,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),5000,0.1073,2
+,,,,,,,,,,,,seller_CALE-0030_1602EC,Zap Gráfica e Editora LTDA,1602EC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),10000,0.0984,2
+,,,,,,,,,,,,seller_CALE-0030_1602ECC,Zap Gráfica e Editora LTDA,1602ECC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),20000,0.0823,2
+product_CART-0207,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),CART-0207,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0207_1607,Zap Gráfica e Editora LTDA,1607,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),500,0.197,2
+,,,,,,,,,,,,seller_CART-0207_1608,Zap Gráfica e Editora LTDA,1608,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),1000,0.1145,2
+,,,,,,,,,,,,seller_CART-0207_1608C,Zap Gráfica e Editora LTDA,1608C,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),2000,0.1105,2
+,,,,,,,,,,,,seller_CART-0207_1608D,Zap Gráfica e Editora LTDA,1608D,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),3000,0.1053,2
+,,,,,,,,,,,,seller_CART-0207_1608E,Zap Gráfica e Editora LTDA,1608E,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),5000,0.0989,2
+,,,,,,,,,,,,seller_CART-0207_1608EC,Zap Gráfica e Editora LTDA,1608EC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),10000,0.0883,2
+,,,,,,,,,,,,seller_CART-0207_1608ECC,Zap Gráfica e Editora LTDA,1608ECC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido (90 x 98mm),20000,0.0748,2
+product_CART-0208,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),CART-0208,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0208_CDVFV5,Zap Gráfica e Editora LTDA,CDVFV5,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),500,0.223,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1,Zap Gráfica e Editora LTDA,CDVFV1,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),1000,0.1395,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1C,Zap Gráfica e Editora LTDA,CDVFV1C,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),2000,0.128,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1CC,Zap Gráfica e Editora LTDA,CDVFV1CC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),3000,0.1253,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1CCC,Zap Gráfica e Editora LTDA,CDVFV1CCC,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),5000,0.1223,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1CCC7,Zap Gráfica e Editora LTDA,CDVFV1CCC7,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),10000,0.1033,2
+,,,,,,,,,,,,seller_CART-0208_CDVFV1CCC8,Zap Gráfica e Editora LTDA,CDVFV1CCC8,CARTÕES DUPLO Couché 300g Verniz UV Total Colorido Frente e Verso (90 x 98mm),20000,0.088,2
+product_CART-0209,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),CART-0209,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0209_CDDK50,Zap Gráfica e Editora LTDA,CDDK50,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),50,0.33,1
+,,,,,,,,,,,,seller_CART-0209_CDDK100,Zap Gráfica e Editora LTDA,CDDK100,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),100,0.265,1
+,,,,,,,,,,,,seller_CART-0209_CDDK250,Zap Gráfica e Editora LTDA,CDDK250,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),250,0.202,1
+,,,,,,,,,,,,seller_CART-0209_CDDK500,Zap Gráfica e Editora LTDA,CDDK500,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),500,0.196,1
+,,,,,,,,,,,,seller_CART-0209_CDDK1000,Zap Gráfica e Editora LTDA,CDDK1000,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),1000,0.1825,1
+product_CART-0210,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),CART-0210,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0210_CDDK50C,Zap Gráfica e Editora LTDA,CDDK50C,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),50,0.45,1
+,,,,,,,,,,,,seller_CART-0210_CDDK100C,Zap Gráfica e Editora LTDA,CDDK100C,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),100,0.375,1
+,,,,,,,,,,,,seller_CART-0210_CDDK250C,Zap Gráfica e Editora LTDA,CDDK250C,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),250,0.314,1
+,,,,,,,,,,,,seller_CART-0210_CDDK500C,Zap Gráfica e Editora LTDA,CDDK500C,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),500,0.29,1
+,,,,,,,,,,,,seller_CART-0210_CDDK1000C,Zap Gráfica e Editora LTDA,CDDK1000C,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),1000,0.2805,1
+product_CART-0211,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),CART-0211,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0211_CDDK50CC2,Zap Gráfica e Editora LTDA,CDDK50CC2,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),50,0.25,1
+,,,,,,,,,,,,seller_CART-0211_CDDK100CC3,Zap Gráfica e Editora LTDA,CDDK100CC3,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),100,0.155,1
+,,,,,,,,,,,,seller_CART-0211_CDDK250CC3,Zap Gráfica e Editora LTDA,CDDK250CC3,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),250,0.114,1
+,,,,,,,,,,,,seller_CART-0211_CDDK500CC3,Zap Gráfica e Editora LTDA,CDDK500CC3,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),500,0.102,1
+,,,,,,,,,,,,seller_CART-0211_CDDK1000C2,Zap Gráfica e Editora LTDA,CDDK1000C2,CARTÕES DUPLO Kraft 250g Preto e Branco Frente e Verso (91 x 102mm),1000,0.0985,1
+product_CART-0212,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),CART-0212,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0212_CDDK50C1,Zap Gráfica e Editora LTDA,CDDK50C1,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),50,0.23,1
+,,,,,,,,,,,,seller_CART-0212_CDDK100C1,Zap Gráfica e Editora LTDA,CDDK100C1,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),100,0.145,1
+,,,,,,,,,,,,seller_CART-0212_CDDK250C1,Zap Gráfica e Editora LTDA,CDDK250C1,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),250,0.106,1
+,,,,,,,,,,,,seller_CART-0212_CDDK500C1,Zap Gráfica e Editora LTDA,CDDK500C1,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),500,0.096,1
+,,,,,,,,,,,,seller_CART-0212_CDDK1000C3,Zap Gráfica e Editora LTDA,CDDK1000C3,CARTÕES DUPLO Kraft 250g Preto e Branco (91 x 102mm),1000,0.0895,1
+product_CART-0213,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),CART-0213,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0213_CDDK50CC,Zap Gráfica e Editora LTDA,CDDK50CC,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),50,0.53,1
+,,,,,,,,,,,,seller_CART-0213_CDDK100CC,Zap Gráfica e Editora LTDA,CDDK100CC,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),100,0.415,1
+,,,,,,,,,,,,seller_CART-0213_CDDK250CC,Zap Gráfica e Editora LTDA,CDDK250CC,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),250,0.33,1
+,,,,,,,,,,,,seller_CART-0213_CDDK500CC,Zap Gráfica e Editora LTDA,CDDK500CC,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),500,0.194,1
+,,,,,,,,,,,,seller_CART-0213_CDDK1000CC,Zap Gráfica e Editora LTDA,CDDK1000CC,CARTÕES DUPLO Kraft 250g Colorido (91 x 102mm),1000,0.1855,1
+product_CART-0214,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),CART-0214,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0214_CDDK50CCC,Zap Gráfica e Editora LTDA,CDDK50CCC,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),50,0.69,1
+,,,,,,,,,,,,seller_CART-0214_CDDK100CCC,Zap Gráfica e Editora LTDA,CDDK100CCC,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),100,0.525,1
+,,,,,,,,,,,,seller_CART-0214_CDDK250CCC,Zap Gráfica e Editora LTDA,CDDK250CCC,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),250,0.366,1
+,,,,,,,,,,,,seller_CART-0214_CDDK500CCC,Zap Gráfica e Editora LTDA,CDDK500CCC,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),500,0.318,1
+,,,,,,,,,,,,seller_CART-0214_CDDK1CC,Zap Gráfica e Editora LTDA,CDDK1CC,CARTÕES DUPLO Kraft 250g Colorido Frente e Verso (91 x 102mm),1000,0.3075,1
+product_CART-0215,CARTÕES DUPLO Gold Master 300g Colorido (91 x 102mm),CART-0215,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0215_GLDD4050,Zap Gráfica e Editora LTDA,GLDD4050,CARTÕES DUPLO Gold Master 300g Colorido (91 x 102mm),50,1.45,1
+,,,,,,,,,,,,seller_CART-0215_GLDD40100,Zap Gráfica e Editora LTDA,GLDD40100,CARTÕES DUPLO Gold Master 300g Colorido (91 x 102mm),100,1.245,1
+,,,,,,,,,,,,seller_CART-0215_GLDD40250,Zap Gráfica e Editora LTDA,GLDD40250,CARTÕES DUPLO Gold Master 300g Colorido (91 x 102mm),250,1.14,1
+product_CART-0216,CARTÕES DUPLO Gold Master 300g Colorido Frente e Verso (91 x 102mm),CART-0216,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0216_GLDD4450,Zap Gráfica e Editora LTDA,GLDD4450,CARTÕES DUPLO Gold Master 300g Colorido Frente e Verso (91 x 102mm),50,1.55,1
+,,,,,,,,,,,,seller_CART-0216_GLDD44100,Zap Gráfica e Editora LTDA,GLDD44100,CARTÕES DUPLO Gold Master 300g Colorido Frente e Verso (91 x 102mm),100,1.335,1
+,,,,,,,,,,,,seller_CART-0216_GLDD44250,Zap Gráfica e Editora LTDA,GLDD44250,CARTÕES DUPLO Gold Master 300g Colorido Frente e Verso (91 x 102mm),250,1.208,1
+product_CART-0217,CARTÕES DUPLO Pero Plus 300g Colorido (91 x 102mm),CART-0217,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0217_PSDD4050,Zap Gráfica e Editora LTDA,PSDD4050,CARTÕES DUPLO Pero Plus 300g Colorido (91 x 102mm),50,1.65,1
+,,,,,,,,,,,,seller_CART-0217_PSD40100,Zap Gráfica e Editora LTDA,PSD40100,CARTÕES DUPLO Pero Plus 300g Colorido (91 x 102mm),100,1.415,1
+,,,,,,,,,,,,seller_CART-0217_PSDD40250,Zap Gráfica e Editora LTDA,PSDD40250,CARTÕES DUPLO Pero Plus 300g Colorido (91 x 102mm),250,1.268,1
+product_CART-0218,CARTÕES DUPLO Pero Plus 300g Colorido Frente e Verso (91 x 102mm),CART-0218,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0218_PSDD4450,Zap Gráfica e Editora LTDA,PSDD4450,CARTÕES DUPLO Pero Plus 300g Colorido Frente e Verso (91 x 102mm),50,1.73,1
+,,,,,,,,,,,,seller_CART-0218_PSD44100,Zap Gráfica e Editora LTDA,PSD44100,CARTÕES DUPLO Pero Plus 300g Colorido Frente e Verso (91 x 102mm),100,1.495,1
+,,,,,,,,,,,,seller_CART-0218_PSDD44250,Zap Gráfica e Editora LTDA,PSDD44250,CARTÕES DUPLO Pero Plus 300g Colorido Frente e Verso (91 x 102mm),250,1.34,1
+product_CART-0219,CARTÕES DUPLO Silver Lux 300g Colorido (91 x 102mm),CART-0219,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0219_SLD4050,Zap Gráfica e Editora LTDA,SLD4050,CARTÕES DUPLO Silver Lux 300g Colorido (91 x 102mm),50,1.29,1
+,,,,,,,,,,,,seller_CART-0219_SLD40100,Zap Gráfica e Editora LTDA,SLD40100,CARTÕES DUPLO Silver Lux 300g Colorido (91 x 102mm),100,1.115,1
+,,,,,,,,,,,,seller_CART-0219_SLD40250,Zap Gráfica e Editora LTDA,SLD40250,CARTÕES DUPLO Silver Lux 300g Colorido (91 x 102mm),250,1.012,1
+product_CART-0220,CARTÕES DUPLO Silver Lux 300g Colorido Frente e Verso (91 x 102mm),CART-0220,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0220_SLD4450,Zap Gráfica e Editora LTDA,SLD4450,CARTÕES DUPLO Silver Lux 300g Colorido Frente e Verso (91 x 102mm),50,1.43,1
+,,,,,,,,,,,,seller_CART-0220_SLD44100,Zap Gráfica e Editora LTDA,SLD44100,CARTÕES DUPLO Silver Lux 300g Colorido Frente e Verso (91 x 102mm),100,1.235,1
+,,,,,,,,,,,,seller_CART-0220_SLD44250,Zap Gráfica e Editora LTDA,SLD44250,CARTÕES DUPLO Silver Lux 300g Colorido Frente e Verso (91 x 102mm),250,1.12,1
+product_CART-0221,CARTÕES DUPLO Supremo 255g Colorido (91 x 102mm),CART-0221,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0221_CDDS4050,Zap Gráfica e Editora LTDA,CDDS4050,CARTÕES DUPLO Supremo 255g Colorido (91 x 102mm),50,0.39,1
+,,,,,,,,,,,,seller_CART-0221_CDDS40100,Zap Gráfica e Editora LTDA,CDDS40100,CARTÕES DUPLO Supremo 255g Colorido (91 x 102mm),100,0.265,1
+,,,,,,,,,,,,seller_CART-0221_CDDS40250,Zap Gráfica e Editora LTDA,CDDS40250,CARTÕES DUPLO Supremo 255g Colorido (91 x 102mm),250,0.19,1
+product_CART-0222,CARTÕES DUPLO Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 102mm),CART-0222,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0222_CDDS4150,Zap Gráfica e Editora LTDA,CDDS4150,CARTÕES DUPLO Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 102mm),50,0.43,1
+,,,,,,,,,,,,seller_CART-0222_CDDS41100,Zap Gráfica e Editora LTDA,CDDS41100,CARTÕES DUPLO Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 102mm),100,0.285,1
+,,,,,,,,,,,,seller_CART-0222_CDDS41250,Zap Gráfica e Editora LTDA,CDDS41250,CARTÕES DUPLO Supremo 255g Colorido Frente e Verso Preto e Branco (91 x 102mm),250,0.21,1
+product_CART-0223,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),CART-0223,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0223_CDDS40250C,Zap Gráfica e Editora LTDA,CDDS40250C,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),500,0.095,2
+,,,,,,,,,,,,seller_CART-0223_CDD40250C,Zap Gráfica e Editora LTDA,CDD40250C,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),1000,0.0845,2
+,,,,,,,,,,,,seller_CART-0223_CDD4025DD,Zap Gráfica e Editora LTDA,CDD4025DD,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),3000,0.0758,2
+,,,,,,,,,,,,seller_CART-0223_CDD4025DDC,Zap Gráfica e Editora LTDA,CDD4025DDC,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),5000,0.0673,2
+,,,,,,,,,,,,seller_CART-0223_CDD4025DDD,Zap Gráfica e Editora LTDA,CDD4025DDD,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),10000,0.0641,2
+,,,,,,,,,,,,seller_CART-0223_CDD4025DDE,Zap Gráfica e Editora LTDA,CDD4025DDE,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido (90 x 98mm),20000,0.0546,2
+product_CART-0224,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),CART-0224,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0224_CDDS41250C,Zap Gráfica e Editora LTDA,CDDS41250C,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),500,0.099,2
+,,,,,,,,,,,,seller_CART-0224_CDD41250C,Zap Gráfica e Editora LTDA,CDD41250C,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),1000,0.0885,2
+,,,,,,,,,,,,seller_CART-0224_CDD41250CC,Zap Gráfica e Editora LTDA,CDD41250CC,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),3000,0.0782,2
+,,,,,,,,,,,,seller_CART-0224_CDD41250DE,Zap Gráfica e Editora LTDA,CDD41250DE,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),5000,0.0747,2
+,,,,,,,,,,,,seller_CART-0224_CDD41250DF,Zap Gráfica e Editora LTDA,CDD41250DF,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),10000,0.0651,2
+,,,,,,,,,,,,seller_CART-0224_CDD41250DG,Zap Gráfica e Editora LTDA,CDD41250DG,CARTÕES DUPLO Supremo 255g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),20000,0.0546,2
+product_CART-0225,CARTÕES DUPLO Supremo 305g Colorido (91 x 102mm),CART-0225,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0225_CDDS4050C,Zap Gráfica e Editora LTDA,CDDS4050C,CARTÕES DUPLO Supremo 305g Colorido (91 x 102mm),50,0.41,1
+,,,,,,,,,,,,seller_CART-0225_CDDS40100C,Zap Gráfica e Editora LTDA,CDDS40100C,CARTÕES DUPLO Supremo 305g Colorido (91 x 102mm),100,0.285,1
+,,,,,,,,,,,,seller_CART-0225_CDDS40250P,Zap Gráfica e Editora LTDA,CDDS40250P,CARTÕES DUPLO Supremo 305g Colorido (91 x 102mm),250,0.208,1
+product_CART-0226,CARTÕES DUPLO Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 102mm),CART-0226,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0226_CDDS4150C,Zap Gráfica e Editora LTDA,CDDS4150C,CARTÕES DUPLO Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 102mm),50,0.45,1
+,,,,,,,,,,,,seller_CART-0226_CDDS41100C,Zap Gráfica e Editora LTDA,CDDS41100C,CARTÕES DUPLO Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 102mm),100,0.305,1
+,,,,,,,,,,,,seller_CART-0226_CDDS41250P,Zap Gráfica e Editora LTDA,CDDS41250P,CARTÕES DUPLO Supremo 305g Colorido Frente e Verso Preto e Branco (91 x 102mm),250,0.228,1
+product_CART-0227,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),CART-0227,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0227_CDDS40305,Zap Gráfica e Editora LTDA,CDDS40305,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),500,0.093,4
+,,,,,,,,,,,,seller_CART-0227_CDD40305,Zap Gráfica e Editora LTDA,CDD40305,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),1000,0.0835,4
+,,,,,,,,,,,,seller_CART-0227_CDD40305C,Zap Gráfica e Editora LTDA,CDD40305C,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),3000,0.0762,4
+,,,,,,,,,,,,seller_CART-0227_CDD40305CC,Zap Gráfica e Editora LTDA,CDD40305CC,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),5000,0.0738,4
+,,,,,,,,,,,,seller_CART-0227_CDD40305CD,Zap Gráfica e Editora LTDA,CDD40305CD,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),10000,0.0717,4
+,,,,,,,,,,,,seller_CART-0227_CDD40305C2,Zap Gráfica e Editora LTDA,CDD40305C2,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido (90 x 98mm),20000,0.0701,4
+product_CART-0228,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),CART-0228,CARTÕES DUPLO,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0228_CDDS41305,Zap Gráfica e Editora LTDA,CDDS41305,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),500,0.097,4
+,,,,,,,,,,,,seller_CART-0228_CDD41305,Zap Gráfica e Editora LTDA,CDD41305,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),1000,0.0865,4
+,,,,,,,,,,,,seller_CART-0228_CDD41305C,Zap Gráfica e Editora LTDA,CDD41305C,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),3000,0.0812,4
+,,,,,,,,,,,,seller_CART-0228_CDD41305CC,Zap Gráfica e Editora LTDA,CDD41305CC,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),5000,0.078,4
+,,,,,,,,,,,,seller_CART-0228_CDD41305CH,Zap Gráfica e Editora LTDA,CDD41305CH,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),10000,0.0755,4
+,,,,,,,,,,,,seller_CART-0228_CDD41305CJ,Zap Gráfica e Editora LTDA,CDD41305CJ,CARTÕES DUPLO Supremo 305g Verniz UV Total Colorido Frente e Verso Preto e Branco (90 x 98mm),20000,0.0732,4
+product_CART-0229,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),CART-0229,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0229_CF251C,Zap Gráfica e Editora LTDA,CF251C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),5,3.6,2
+,,,,,,,,,,,,seller_CART-0229_CF251D,Zap Gráfica e Editora LTDA,CF251D,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),10,3.25,2
+,,,,,,,,,,,,seller_CART-0229_CF07C,Zap Gráfica e Editora LTDA,CF07C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),25,2.46,2
+,,,,,,,,,,,,seller_CART-0229_CF10C,Zap Gráfica e Editora LTDA,CF10C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),50,2.15,2
+,,,,,,,,,,,,seller_CART-0229_CF13C,Zap Gráfica e Editora LTDA,CF13C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),100,1.995,2
+,,,,,,,,,,,,seller_CART-0229_CF19C,Zap Gráfica e Editora LTDA,CF19C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),250,1.912,2
+,,,,,,,,,,,,seller_CART-0229_CF16C,Zap Gráfica e Editora LTDA,CF16C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),500,1.885,2
+,,,,,,,,,,,,seller_CART-0229_CF22C,Zap Gráfica e Editora LTDA,CF22C,CARTÕES FIDELIDADE 5g Colorido (59 x 91mm),1000,1.868,2
+product_CART-0230,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),CART-0230,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0230_CF252C,Zap Gráfica e Editora LTDA,CF252C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),5,3.8,2
+,,,,,,,,,,,,seller_CART-0230_CF252D,Zap Gráfica e Editora LTDA,CF252D,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),10,3.65,2
+,,,,,,,,,,,,seller_CART-0230_CF08C,Zap Gráfica e Editora LTDA,CF08C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),25,2.62,2
+,,,,,,,,,,,,seller_CART-0230_CF11C,Zap Gráfica e Editora LTDA,CF11C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),50,2.21,2
+,,,,,,,,,,,,seller_CART-0230_CF14C,Zap Gráfica e Editora LTDA,CF14C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),100,2.035,2
+,,,,,,,,,,,,seller_CART-0230_CF20C,Zap Gráfica e Editora LTDA,CF20C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),250,1.944,2
+,,,,,,,,,,,,seller_CART-0230_CF17C,Zap Gráfica e Editora LTDA,CF17C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),500,1.909,2
+,,,,,,,,,,,,seller_CART-0230_CF23C,Zap Gráfica e Editora LTDA,CF23C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (59 x 91mm),1000,1.896,2
+product_CART-0231,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),CART-0231,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0231_CF253C,Zap Gráfica e Editora LTDA,CF253C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),5,5.4,2
+,,,,,,,,,,,,seller_CART-0231_CF253D,Zap Gráfica e Editora LTDA,CF253D,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),10,4.95,2
+,,,,,,,,,,,,seller_CART-0231_CF09C,Zap Gráfica e Editora LTDA,CF09C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),25,2.66,2
+,,,,,,,,,,,,seller_CART-0231_CF12C,Zap Gráfica e Editora LTDA,CF12C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),50,2.27,2
+,,,,,,,,,,,,seller_CART-0231_CF15C,Zap Gráfica e Editora LTDA,CF15C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),100,2.125,2
+,,,,,,,,,,,,seller_CART-0231_CF21C,Zap Gráfica e Editora LTDA,CF21C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),250,2.028,2
+,,,,,,,,,,,,seller_CART-0231_CF18C,Zap Gráfica e Editora LTDA,CF18C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),500,1.995,2
+,,,,,,,,,,,,seller_CART-0231_CF24C,Zap Gráfica e Editora LTDA,CF24C,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (59 x 91mm),1000,1.98,2
+product_CART-0232,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),CART-0232,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0232_CF251CC,Zap Gráfica e Editora LTDA,CF251CC,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),5,3.6,2
+,,,,,,,,,,,,seller_CART-0232_CF251DC,Zap Gráfica e Editora LTDA,CF251DC,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),10,3.45,2
+,,,,,,,,,,,,seller_CART-0232_CF07,Zap Gráfica e Editora LTDA,CF07,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),25,2.46,2
+,,,,,,,,,,,,seller_CART-0232_CF10,Zap Gráfica e Editora LTDA,CF10,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),50,2.15,2
+,,,,,,,,,,,,seller_CART-0232_CF13,Zap Gráfica e Editora LTDA,CF13,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),100,1.995,2
+,,,,,,,,,,,,seller_CART-0232_CF19,Zap Gráfica e Editora LTDA,CF19,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),250,1.912,2
+,,,,,,,,,,,,seller_CART-0232_CF16,Zap Gráfica e Editora LTDA,CF16,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),500,1.885,2
+,,,,,,,,,,,,seller_CART-0232_CF22,Zap Gráfica e Editora LTDA,CF22,CARTÕES FIDELIDADE 5g Colorido (91 x 59mm),1000,1.868,2
+product_CART-0233,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),CART-0233,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0233_CF252CC,Zap Gráfica e Editora LTDA,CF252CC,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),5,4.0,2
+,,,,,,,,,,,,seller_CART-0233_CF252DC,Zap Gráfica e Editora LTDA,CF252DC,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),10,3.85,2
+,,,,,,,,,,,,seller_CART-0233_CF08,Zap Gráfica e Editora LTDA,CF08,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),25,2.5,2
+,,,,,,,,,,,,seller_CART-0233_CF11,Zap Gráfica e Editora LTDA,CF11,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),50,2.27,2
+,,,,,,,,,,,,seller_CART-0233_CF14,Zap Gráfica e Editora LTDA,CF14,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),100,2.065,2
+,,,,,,,,,,,,seller_CART-0233_CF20,Zap Gráfica e Editora LTDA,CF20,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),250,1.944,2
+,,,,,,,,,,,,seller_CART-0233_CF17,Zap Gráfica e Editora LTDA,CF17,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),500,1.909,2
+,,,,,,,,,,,,seller_CART-0233_CF23,Zap Gráfica e Editora LTDA,CF23,CARTÕES FIDELIDADE 5g Colorido Frente e Verso Preto e Branco (91 x 59mm),1000,1.896,2
+product_CART-0234,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),CART-0234,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0234_CF253CC,Zap Gráfica e Editora LTDA,CF253CC,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),5,5.4,2
+,,,,,,,,,,,,seller_CART-0234_CF253DC,Zap Gráfica e Editora LTDA,CF253DC,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),10,4.95,2
+,,,,,,,,,,,,seller_CART-0234_CF09,Zap Gráfica e Editora LTDA,CF09,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),25,2.66,2
+,,,,,,,,,,,,seller_CART-0234_CF12,Zap Gráfica e Editora LTDA,CF12,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),50,2.33,2
+,,,,,,,,,,,,seller_CART-0234_CF15,Zap Gráfica e Editora LTDA,CF15,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),100,2.125,2
+,,,,,,,,,,,,seller_CART-0234_CF21,Zap Gráfica e Editora LTDA,CF21,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),250,2.028,2
+,,,,,,,,,,,,seller_CART-0234_CF18,Zap Gráfica e Editora LTDA,CF18,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),500,2.003,2
+,,,,,,,,,,,,seller_CART-0234_CF24,Zap Gráfica e Editora LTDA,CF24,CARTÕES FIDELIDADE 5g Colorido Frente e Verso (91 x 59mm),1000,1.98,2
+product_CART-0235,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),CART-0235,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0235_CF01C,Zap Gráfica e Editora LTDA,CF01C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),1,12.5,2
+,,,,,,,,,,,,seller_CART-0235_CF47C,Zap Gráfica e Editora LTDA,CF47C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),5,3.8,2
+,,,,,,,,,,,,seller_CART-0235_CF02C,Zap Gráfica e Editora LTDA,CF02C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),10,3.65,2
+,,,,,,,,,,,,seller_CART-0235_CF25C,Zap Gráfica e Editora LTDA,CF25C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),25,2.66,2
+,,,,,,,,,,,,seller_CART-0235_CF28C,Zap Gráfica e Editora LTDA,CF28C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),50,2.31,2
+,,,,,,,,,,,,seller_CART-0235_CF31C,Zap Gráfica e Editora LTDA,CF31C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),100,2.115,2
+,,,,,,,,,,,,seller_CART-0235_CF34C,Zap Gráfica e Editora LTDA,CF34C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),250,1.996,2
+,,,,,,,,,,,,seller_CART-0235_CF37C,Zap Gráfica e Editora LTDA,CF37C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),500,1.961,2
+,,,,,,,,,,,,seller_CART-0235_CF40C,Zap Gráfica e Editora LTDA,CF40C,CARTÕES FIDELIDADE 75g Colorido (59 x 91mm),1000,1.946,2
+product_CART-0236,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),CART-0236,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0236_CF03C,Zap Gráfica e Editora LTDA,CF03C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),1,13.5,2
+,,,,,,,,,,,,seller_CART-0236_CF46C,Zap Gráfica e Editora LTDA,CF46C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),5,4.2,2
+,,,,,,,,,,,,seller_CART-0236_CF04C,Zap Gráfica e Editora LTDA,CF04C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),10,4.05,2
+,,,,,,,,,,,,seller_CART-0236_CF26C,Zap Gráfica e Editora LTDA,CF26C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),25,2.7,2
+,,,,,,,,,,,,seller_CART-0236_CF29C,Zap Gráfica e Editora LTDA,CF29C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),50,2.33,2
+,,,,,,,,,,,,seller_CART-0236_CF32C,Zap Gráfica e Editora LTDA,CF32C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),100,2.115,2
+,,,,,,,,,,,,seller_CART-0236_CF35C,Zap Gráfica e Editora LTDA,CF35C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),250,2.02,2
+,,,,,,,,,,,,seller_CART-0236_CF38C,Zap Gráfica e Editora LTDA,CF38C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),500,1.989,2
+,,,,,,,,,,,,seller_CART-0236_CF41C,Zap Gráfica e Editora LTDA,CF41C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (59 x 91mm),1000,1.974,2
+product_CART-0237,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),CART-0237,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0237_CF06C,Zap Gráfica e Editora LTDA,CF06C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),1,14.5,2
+,,,,,,,,,,,,seller_CART-0237_CF05C,Zap Gráfica e Editora LTDA,CF05C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),5,5.6,2
+,,,,,,,,,,,,seller_CART-0237_CF48C,Zap Gráfica e Editora LTDA,CF48C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),10,5.35,2
+,,,,,,,,,,,,seller_CART-0237_CF27C,Zap Gráfica e Editora LTDA,CF27C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),25,2.74,2
+,,,,,,,,,,,,seller_CART-0237_CF30C,Zap Gráfica e Editora LTDA,CF30C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),50,2.43,2
+,,,,,,,,,,,,seller_CART-0237_CF33C,Zap Gráfica e Editora LTDA,CF33C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),100,2.225,2
+,,,,,,,,,,,,seller_CART-0237_CF36C,Zap Gráfica e Editora LTDA,CF36C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),250,2.116,2
+,,,,,,,,,,,,seller_CART-0237_CF39C,Zap Gráfica e Editora LTDA,CF39C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),500,2.075,2
+,,,,,,,,,,,,seller_CART-0237_CF42C,Zap Gráfica e Editora LTDA,CF42C,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (59 x 91mm),1000,2.059,2
+product_CART-0238,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),CART-0238,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0238_CF01,Zap Gráfica e Editora LTDA,CF01,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),1,12.5,2
+,,,,,,,,,,,,seller_CART-0238_CF47,Zap Gráfica e Editora LTDA,CF47,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),5,3.8,2
+,,,,,,,,,,,,seller_CART-0238_CF02,Zap Gráfica e Editora LTDA,CF02,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),10,3.65,2
+,,,,,,,,,,,,seller_CART-0238_CF25,Zap Gráfica e Editora LTDA,CF25,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),25,2.66,2
+,,,,,,,,,,,,seller_CART-0238_CF28,Zap Gráfica e Editora LTDA,CF28,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),50,2.31,2
+,,,,,,,,,,,,seller_CART-0238_CF31,Zap Gráfica e Editora LTDA,CF31,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),100,2.115,2
+,,,,,,,,,,,,seller_CART-0238_CF34,Zap Gráfica e Editora LTDA,CF34,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),250,2.008,2
+,,,,,,,,,,,,seller_CART-0238_CF37,Zap Gráfica e Editora LTDA,CF37,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),500,1.961,2
+,,,,,,,,,,,,seller_CART-0238_CF40,Zap Gráfica e Editora LTDA,CF40,CARTÕES FIDELIDADE 75g Colorido (91 x 59mm),1000,1.946,2
+product_CART-0239,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),CART-0239,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0239_CF03,Zap Gráfica e Editora LTDA,CF03,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),1,13.5,2
+,,,,,,,,,,,,seller_CART-0239_CF46,Zap Gráfica e Editora LTDA,CF46,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),5,4.2,2
+,,,,,,,,,,,,seller_CART-0239_CF04,Zap Gráfica e Editora LTDA,CF04,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),10,4.05,2
+,,,,,,,,,,,,seller_CART-0239_CF26,Zap Gráfica e Editora LTDA,CF26,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),25,2.58,2
+,,,,,,,,,,,,seller_CART-0239_CF29,Zap Gráfica e Editora LTDA,CF29,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),50,2.33,2
+,,,,,,,,,,,,seller_CART-0239_CF32,Zap Gráfica e Editora LTDA,CF32,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),100,2.145,2
+,,,,,,,,,,,,seller_CART-0239_CF35,Zap Gráfica e Editora LTDA,CF35,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),250,2.02,2
+,,,,,,,,,,,,seller_CART-0239_CF38,Zap Gráfica e Editora LTDA,CF38,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),500,1.989,2
+,,,,,,,,,,,,seller_CART-0239_CF41,Zap Gráfica e Editora LTDA,CF41,CARTÕES FIDELIDADE 75g Colorido Frente e Verso Preto e Branco (91 x 59mm),1000,1.974,2
+product_CART-0240,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),CART-0240,CARTÕES FIDELIDADE,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0240_CF06,Zap Gráfica e Editora LTDA,CF06,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),1,14.5,2
+,,,,,,,,,,,,seller_CART-0240_CF05,Zap Gráfica e Editora LTDA,CF05,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),5,5.6,2
+,,,,,,,,,,,,seller_CART-0240_CF48,Zap Gráfica e Editora LTDA,CF48,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),10,5.35,2
+,,,,,,,,,,,,seller_CART-0240_CF27,Zap Gráfica e Editora LTDA,CF27,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),25,2.74,2
+,,,,,,,,,,,,seller_CART-0240_CF30,Zap Gráfica e Editora LTDA,CF30,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),50,2.43,2
+,,,,,,,,,,,,seller_CART-0240_CF33,Zap Gráfica e Editora LTDA,CF33,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),100,2.225,2
+,,,,,,,,,,,,seller_CART-0240_CF36,Zap Gráfica e Editora LTDA,CF36,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),250,2.116,2
+,,,,,,,,,,,,seller_CART-0240_CF39,Zap Gráfica e Editora LTDA,CF39,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),500,2.075,2
+,,,,,,,,,,,,seller_CART-0240_CF42,Zap Gráfica e Editora LTDA,CF42,CARTÕES FIDELIDADE 75g Colorido Frente e Verso (91 x 59mm),1000,2.059,2

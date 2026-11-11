@@ -1,0 +1,27 @@
+Vamos criar algumas regras no tratamento dos dados para importação no odoo usando 'grafica-pipeline'. Precisamos extrair informações, incluir atributos e fazer cálculos específicos para as seguintes categorias:
+
+Todas as categorias:
+    - Se o tamanho for '1000 x 1000' geralmente é o preço por m²
+    - Verificar se as descrições fazem menção a preço por m²
+    - Mudar a categoria de UM de 'unidade' para m² nesses casos
+    - PRAZO DE ENTREGA - somar 4 dias ao prazo do fornecedor. (dá pra fazer isso nativamente no Odoo?)
+
+Adesivos:
+    - Cálculo por metro quadrado
+    - 
+
+Banners:
+    - Cálculo por metro quadrado
+
+Cartazes:
+    - Mudar 
+
+Crachás
+    - 
+
+PANFLETOS, FLYERS E FOLHETOS:
+    - 200x300mm, 200x280mm, 210x297mm, 210x300mm = CARTAZETE
+    - 300X400mm, 280x400mm, 300x400mm = CARTAZ
+    - Para todos os outros formatos nessa categoria = PANFLETO
+
+

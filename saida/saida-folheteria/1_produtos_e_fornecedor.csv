@@ -1,0 +1,196 @@
+id,name,default_code,categ_id,detailed_type,company_id,purchase_ok,sale_ok,invoice_policy,uom_id,uom_po_id,service_to_purchase,seller_ids/id,seller_ids/partner_id,seller_ids/product_code,seller_ids/product_name,seller_ids/min_qty,seller_ids/price,seller_ids/delay
+product_PANF-0038,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",PANF-0038,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0038_PD833,Zap Gráfica e Editora LTDA,PD833,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",100,0.665,1
+,,,,,,,,,,,,seller_PANF-0038_PD836,Zap Gráfica e Editora LTDA,PD836,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",200,0.5925,1
+,,,,,,,,,,,,seller_PANF-0038_11516,Zap Gráfica e Editora LTDA,11516,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",1000,0.1825,3
+,,,,,,,,,,,,seller_PANF-0038_1515B,Zap Gráfica e Editora LTDA,1515B,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",2500,0.0804,3
+,,,,,,,,,,,,seller_PANF-0038_7103A,Zap Gráfica e Editora LTDA,7103A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",5000,0.0579,3
+,,,,,,,,,,,,seller_PANF-0038_PN10004,Zap Gráfica e Editora LTDA,PN10004,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (100 x 150mm)",10000,0.0557,3
+product_PANF-0039,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",PANF-0039,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0039_PD831,Zap Gráfica e Editora LTDA,PD831,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",100,0.525,1
+,,,,,,,,,,,,seller_PANF-0039_PD834,Zap Gráfica e Editora LTDA,PD834,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",200,0.4825,1
+,,,,,,,,,,,,seller_PANF-0039_6103,Zap Gráfica e Editora LTDA,6103,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",1000,0.1385,3
+,,,,,,,,,,,,seller_PANF-0039_1515,Zap Gráfica e Editora LTDA,1515,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",2500,0.07,3
+,,,,,,,,,,,,seller_PANF-0039_7503A,Zap Gráfica e Editora LTDA,7503A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",5000,0.0515,3
+,,,,,,,,,,,,seller_PANF-0039_PN102,Zap Gráfica e Editora LTDA,PN102,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (100 x 150mm)",10000,0.0493,3
+product_PANF-0040,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",PANF-0040,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0040_PD832,Zap Gráfica e Editora LTDA,PD832,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",100,0.635,1
+,,,,,,,,,,,,seller_PANF-0040_PD835,Zap Gráfica e Editora LTDA,PD835,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",200,0.5725,1
+,,,,,,,,,,,,seller_PANF-0040_6203,Zap Gráfica e Editora LTDA,6203,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",1000,0.1605,3
+,,,,,,,,,,,,seller_PANF-0040_1515A,Zap Gráfica e Editora LTDA,1515A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",2500,0.0736,3
+,,,,,,,,,,,,seller_PANF-0040_7503B,Zap Gráfica e Editora LTDA,7503B,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",5000,0.0533,3
+,,,,,,,,,,,,seller_PANF-0040_PN501,Zap Gráfica e Editora LTDA,PN501,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (100 x 150mm)",10000,0.0505,3
+product_FILI-0003,Filipeta Couché 115g Colorido (100 x 200mm),FILI-0003,Filipeta,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_FILI-0003_6102A2,Zap Gráfica e Editora LTDA,6102A2,Filipeta Couché 115g Colorido (100 x 200mm),100,0.805,3
+,,,,,,,,,,,,seller_FILI-0003_6102A1,Zap Gráfica e Editora LTDA,6102A1,Filipeta Couché 115g Colorido (100 x 200mm),200,0.7525,3
+,,,,,,,,,,,,seller_FILI-0003_6102A,Zap Gráfica e Editora LTDA,6102A,Filipeta Couché 115g Colorido (100 x 200mm),1000,0.189,3
+,,,,,,,,,,,,seller_FILI-0003_6402A,Zap Gráfica e Editora LTDA,6402A,Filipeta Couché 115g Colorido (100 x 200mm),2500,0.1,3
+,,,,,,,,,,,,seller_FILI-0003_7502AC,Zap Gráfica e Editora LTDA,7502AC,Filipeta Couché 115g Colorido (100 x 200mm),5000,0.0752,3
+,,,,,,,,,,,,seller_FILI-0003_PN101A,Zap Gráfica e Editora LTDA,PN101A,Filipeta Couché 115g Colorido (100 x 200mm),10000,0.0729,3
+product_FILI-0004,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),FILI-0004,Filipeta,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_FILI-0004_6202CP1,Zap Gráfica e Editora LTDA,6202CP1,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),100,0.935,3
+,,,,,,,,,,,,seller_FILI-0004_6202CP,Zap Gráfica e Editora LTDA,6202CP,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),200,0.8825,3
+,,,,,,,,,,,,seller_FILI-0004_6202C,Zap Gráfica e Editora LTDA,6202C,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),1000,0.216,3
+,,,,,,,,,,,,seller_FILI-0004_P15413AC,Zap Gráfica e Editora LTDA,P15413AC,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),2500,0.108,3
+,,,,,,,,,,,,seller_FILI-0004_P15445MAC,Zap Gráfica e Editora LTDA,P15445MAC,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),5000,0.0772,3
+,,,,,,,,,,,,seller_FILI-0004_P154110MC,Zap Gráfica e Editora LTDA,P154110MC,Filipeta Couché 115g Colorido Frente e Verso Preto e Branco (100 x 200mm),10000,0.077,3
+product_FILI-0008,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),FILI-0008,Filipeta,service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_FILI-0008_P15441MA5,Zap Gráfica e Editora LTDA,P15441MA5,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),100,1.045,3
+,,,,,,,,,,,,seller_FILI-0008_P15441MA4,Zap Gráfica e Editora LTDA,P15441MA4,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),200,0.9875,3
+,,,,,,,,,,,,seller_FILI-0008_P15441MA,Zap Gráfica e Editora LTDA,P15441MA,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),1000,0.244,3
+,,,,,,,,,,,,seller_FILI-0008_P15413ACC,Zap Gráfica e Editora LTDA,P15413ACC,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),2500,0.1156,3
+,,,,,,,,,,,,seller_FILI-0008_P15445MA,Zap Gráfica e Editora LTDA,P15445MA,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),5000,0.0844,3
+,,,,,,,,,,,,seller_FILI-0008_P154410MC,Zap Gráfica e Editora LTDA,P154410MC,Filipeta Couché 115g Colorido Frente e Verso (100 x 200mm),10000,0.082,3
+product_PANF-0041,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",PANF-0041,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0041_PD851,Zap Gráfica e Editora LTDA,PD851,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",100,1.215,1
+,,,,,,,,,,,,seller_PANF-0041_PD854,Zap Gráfica e Editora LTDA,PD854,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",200,1.1625,1
+,,,,,,,,,,,,seller_PANF-0041_11522,Zap Gráfica e Editora LTDA,11522,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",1000,0.35,3
+,,,,,,,,,,,,seller_PANF-0041_1521B,Zap Gráfica e Editora LTDA,1521B,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",2500,0.1516,3
+,,,,,,,,,,,,seller_PANF-0041_7101A,Zap Gráfica e Editora LTDA,7101A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",5000,0.1104,3
+,,,,,,,,,,,,seller_PANF-0041_PN10001,Zap Gráfica e Editora LTDA,PN10001,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (150 x 200mm)",10000,0.1231,3
+product_PANF-0042,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",PANF-0042,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0042_PD849,Zap Gráfica e Editora LTDA,PD849,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",100,0.875,1
+,,,,,,,,,,,,seller_PANF-0042_PD852,Zap Gráfica e Editora LTDA,PD852,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",200,0.8325,1
+,,,,,,,,,,,,seller_PANF-0042_6101,Zap Gráfica e Editora LTDA,6101,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",1000,0.287,3
+,,,,,,,,,,,,seller_PANF-0042_1521,Zap Gráfica e Editora LTDA,1521,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",2500,0.1292,3
+,,,,,,,,,,,,seller_PANF-0042_7501A,Zap Gráfica e Editora LTDA,7501A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",5000,0.0982,3
+,,,,,,,,,,,,seller_PANF-0042_PN104,Zap Gráfica e Editora LTDA,PN104,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (150 x 200mm)",10000,0.0958,3
+product_PANF-0043,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",PANF-0043,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0043_PD850,Zap Gráfica e Editora LTDA,PD850,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",100,1.045,1
+,,,,,,,,,,,,seller_PANF-0043_PD853,Zap Gráfica e Editora LTDA,PD853,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",200,0.9825,1
+,,,,,,,,,,,,seller_PANF-0043_6201,Zap Gráfica e Editora LTDA,6201,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",1000,0.331,3
+,,,,,,,,,,,,seller_PANF-0043_1521A,Zap Gráfica e Editora LTDA,1521A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",2500,0.168,3
+,,,,,,,,,,,,seller_PANF-0043_7501AC,Zap Gráfica e Editora LTDA,7501AC,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",5000,0.1654,3
+,,,,,,,,,,,,seller_PANF-0043_PN100A,Zap Gráfica e Editora LTDA,PN100A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (150 x 200mm)",10000,0.1616,3
+product_PANF-0044,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",PANF-0044,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0044_PD845,Zap Gráfica e Editora LTDA,PD845,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",100,1.9899,1
+,,,,,,,,,,,,seller_PANF-0044_PD848,Zap Gráfica e Editora LTDA,PD848,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",200,1.9075,1
+,,,,,,,,,,,,seller_PANF-0044_11531,Zap Gráfica e Editora LTDA,11531,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",1000,0.61,3
+,,,,,,,,,,,,seller_PANF-0044_1530B,Zap Gráfica e Editora LTDA,1530B,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",2500,0.354,3
+,,,,,,,,,,,,seller_PANF-0044_7100A,Zap Gráfica e Editora LTDA,7100A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",5000,0.2929,3
+,,,,,,,,,,,,seller_PANF-0044_PN10002,Zap Gráfica e Editora LTDA,PN10002,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (200 x 300mm)",10000,0.2832,3
+product_PANF-0045,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",PANF-0045,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0045_PD843,Zap Gráfica e Editora LTDA,PD843,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",100,1.6199,1
+,,,,,,,,,,,,seller_PANF-0045_PD846,Zap Gráfica e Editora LTDA,PD846,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",200,1.5425,1
+,,,,,,,,,,,,seller_PANF-0045_6100,Zap Gráfica e Editora LTDA,6100,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",1000,0.5,3
+,,,,,,,,,,,,seller_PANF-0045_1530,Zap Gráfica e Editora LTDA,1530,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",2500,0.308,3
+,,,,,,,,,,,,seller_PANF-0045_7500A,Zap Gráfica e Editora LTDA,7500A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",5000,0.2815,3
+,,,,,,,,,,,,seller_PANF-0045_PN103,Zap Gráfica e Editora LTDA,PN103,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (200 x 300mm)",10000,0.2577,3
+product_PANF-0046,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",PANF-0046,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0046_PD844,Zap Gráfica e Editora LTDA,PD844,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",100,1.7299,1
+,,,,,,,,,,,,seller_PANF-0046_PD847,Zap Gráfica e Editora LTDA,PD847,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",200,1.6375,1
+,,,,,,,,,,,,seller_PANF-0046_6200,Zap Gráfica e Editora LTDA,6200,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",1000,0.555,3
+,,,,,,,,,,,,seller_PANF-0046_1530A,Zap Gráfica e Editora LTDA,1530A,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",2500,0.3296,3
+,,,,,,,,,,,,seller_PANF-0046_7500B,Zap Gráfica e Editora LTDA,7500B,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",5000,0.2873,3
+,,,,,,,,,,,,seller_PANF-0046_PN1000C,Zap Gráfica e Editora LTDA,PN1000C,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (200 x 300mm)",10000,0.2625,3
+product_CART-0096,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",CART-0096,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0096_PAN11501C1,Zap Gráfica e Editora LTDA,PAN11501C1,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",100,2.405,3
+,,,,,,,,,,,,seller_CART-0096_PAN11501C,Zap Gráfica e Editora LTDA,PAN11501C,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",200,2.2975,3
+,,,,,,,,,,,,seller_CART-0096_PAN11501,Zap Gráfica e Editora LTDA,PAN11501,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",1000,1.113,3
+,,,,,,,,,,,,seller_CART-0096_PAN11502,Zap Gráfica e Editora LTDA,PAN11502,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",2500,0.4986,3
+,,,,,,,,,,,,seller_CART-0096_PAN11504,Zap Gráfica e Editora LTDA,PAN11504,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",5000,0.3813,3
+,,,,,,,,,,,,seller_CART-0096_PAN11505,Zap Gráfica e Editora LTDA,PAN11505,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido (300 x 400mm)",10000,0.3775,3
+product_PANF-0047,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",PANF-0047,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0047_PN11506C1,Zap Gráfica e Editora LTDA,PN11506C1,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",100,2.805,3
+,,,,,,,,,,,,seller_PANF-0047_PN11506C,Zap Gráfica e Editora LTDA,PN11506C,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",200,2.6725,3
+,,,,,,,,,,,,seller_PANF-0047_PN11506,Zap Gráfica e Editora LTDA,PN11506,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",1000,1.173,3
+,,,,,,,,,,,,seller_PANF-0047_PN11507,Zap Gráfica e Editora LTDA,PN11507,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",2500,0.593,3
+,,,,,,,,,,,,seller_PANF-0047_PN11509,Zap Gráfica e Editora LTDA,PN11509,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",5000,0.5929,3
+,,,,,,,,,,,,seller_PANF-0047_PN11510,Zap Gráfica e Editora LTDA,PN11510,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso Preto e Branco (300 x 400mm)",10000,0.4187,3
+product_PANF-0048,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",PANF-0048,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0048_PN11511C1,Zap Gráfica e Editora LTDA,PN11511C1,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",100,3.975,3
+,,,,,,,,,,,,seller_PANF-0048_PN11511C,Zap Gráfica e Editora LTDA,PN11511C,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",200,3.8025,3
+,,,,,,,,,,,,seller_PANF-0048_PN11511,Zap Gráfica e Editora LTDA,PN11511,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",1000,1.283,3
+,,,,,,,,,,,,seller_PANF-0048_PN11512,Zap Gráfica e Editora LTDA,PN11512,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",2500,0.5818,3
+,,,,,,,,,,,,seller_PANF-0048_PN11514,Zap Gráfica e Editora LTDA,PN11514,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",5000,0.4319,3
+,,,,,,,,,,,,seller_PANF-0048_PN11515,Zap Gráfica e Editora LTDA,PN11515,"PANFLETOS, FLYERS E FOLHETOS Couché 115g Colorido Frente e Verso (300 x 400mm)",10000,0.4274,3
+product_PANF-0084,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",PANF-0084,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0084_PD801,Zap Gráfica e Editora LTDA,PD801,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",100,0.295,1
+,,,,,,,,,,,,seller_PANF-0084_PD804,Zap Gráfica e Editora LTDA,PD804,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",200,0.2625,1
+,,,,,,,,,,,,seller_PANF-0084_PATSE29C,Zap Gráfica e Editora LTDA,PATSE29C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",500,0.15,1
+,,,,,,,,,,,,seller_PANF-0084_PATSE29,Zap Gráfica e Editora LTDA,PATSE29,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",1000,0.0955,1
+,,,,,,,,,,,,seller_PANF-0084_PATSE01,Zap Gráfica e Editora LTDA,PATSE01,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",2500,0.0544,1
+,,,,,,,,,,,,seller_PANF-0084_PATSE06,Zap Gráfica e Editora LTDA,PATSE06,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",5000,0.0411,2
+,,,,,,,,,,,,seller_PANF-0084_PATSE08,Zap Gráfica e Editora LTDA,PATSE08,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (100 x 140mm)",10000,0.0367,1
+product_PANF-0085,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",PANF-0085,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0085_PD802,Zap Gráfica e Editora LTDA,PD802,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",100,0.335,1
+,,,,,,,,,,,,seller_PANF-0085_PD805,Zap Gráfica e Editora LTDA,PD805,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",200,0.3025,1
+,,,,,,,,,,,,seller_PANF-0085_PATSE32C,Zap Gráfica e Editora LTDA,PATSE32C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",500,0.192,2
+,,,,,,,,,,,,seller_PANF-0085_PATSE32,Zap Gráfica e Editora LTDA,PATSE32,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",1000,0.0995,2
+,,,,,,,,,,,,seller_PANF-0085_PATSE02,Zap Gráfica e Editora LTDA,PATSE02,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",2500,0.0572,2
+,,,,,,,,,,,,seller_PANF-0085_PATSE05,Zap Gráfica e Editora LTDA,PATSE05,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",5000,0.0435,2
+,,,,,,,,,,,,seller_PANF-0085_PATSE09,Zap Gráfica e Editora LTDA,PATSE09,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (100 x 140mm)",10000,0.0387,2
+product_PANF-0086,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",PANF-0086,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0086_PD803,Zap Gráfica e Editora LTDA,PD803,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",100,0.485,1
+,,,,,,,,,,,,seller_PANF-0086_PD806,Zap Gráfica e Editora LTDA,PD806,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",200,0.4375,1
+,,,,,,,,,,,,seller_PANF-0086_PATSE33C,Zap Gráfica e Editora LTDA,PATSE33C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",500,0.22,2
+,,,,,,,,,,,,seller_PANF-0086_PATSE33,Zap Gráfica e Editora LTDA,PATSE33,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",1000,0.1115,2
+,,,,,,,,,,,,seller_PANF-0086_PATSE03,Zap Gráfica e Editora LTDA,PATSE03,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",2500,0.0596,2
+,,,,,,,,,,,,seller_PANF-0086_PATSE04,Zap Gráfica e Editora LTDA,PATSE04,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",5000,0.0467,2
+,,,,,,,,,,,,seller_PANF-0086_PATSE10,Zap Gráfica e Editora LTDA,PATSE10,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (100 x 140mm)",10000,0.0407,2
+product_PANF-0087,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",PANF-0087,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0087_PD813,Zap Gráfica e Editora LTDA,PD813,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",100,0.715,1
+,,,,,,,,,,,,seller_PANF-0087_PD816,Zap Gráfica e Editora LTDA,PD816,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",200,0.6725,1
+,,,,,,,,,,,,seller_PANF-0087_PATSE30C,Zap Gráfica e Editora LTDA,PATSE30C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",500,0.237,1
+,,,,,,,,,,,,seller_PANF-0087_PATSE30,Zap Gráfica e Editora LTDA,PATSE30,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",1000,0.1705,1
+,,,,,,,,,,,,seller_PANF-0087_PATSE11,Zap Gráfica e Editora LTDA,PATSE11,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",2500,0.0998,1
+,,,,,,,,,,,,seller_PANF-0087_PATSE14,Zap Gráfica e Editora LTDA,PATSE14,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",5000,0.0778,1
+,,,,,,,,,,,,seller_PANF-0087_PATSE17,Zap Gráfica e Editora LTDA,PATSE17,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (140 x 200mm)",10000,0.0709,1
+product_PANF-0088,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",PANF-0088,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0088_PD814,Zap Gráfica e Editora LTDA,PD814,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",100,0.795,1
+,,,,,,,,,,,,seller_PANF-0088_PD817,Zap Gráfica e Editora LTDA,PD817,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",200,0.7575,1
+,,,,,,,,,,,,seller_PANF-0088_PATSE34C,Zap Gráfica e Editora LTDA,PATSE34C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",500,0.295,2
+,,,,,,,,,,,,seller_PANF-0088_PATSE34,Zap Gráfica e Editora LTDA,PATSE34,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",1000,0.1945,2
+,,,,,,,,,,,,seller_PANF-0088_PATSE12,Zap Gráfica e Editora LTDA,PATSE12,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",2500,0.1022,2
+,,,,,,,,,,,,seller_PANF-0088_PATSE15,Zap Gráfica e Editora LTDA,PATSE15,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",5000,0.0822,2
+,,,,,,,,,,,,seller_PANF-0088_PATSE18,Zap Gráfica e Editora LTDA,PATSE18,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (140 x 200mm)",10000,0.074,2
+product_PANF-0089,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",PANF-0089,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0089_PD815,Zap Gráfica e Editora LTDA,PD815,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",100,1.145,1
+,,,,,,,,,,,,seller_PANF-0089_PD818,Zap Gráfica e Editora LTDA,PD818,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",200,1.0825,1
+,,,,,,,,,,,,seller_PANF-0089_PATSE35C,Zap Gráfica e Editora LTDA,PATSE35C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",500,0.299,2
+,,,,,,,,,,,,seller_PANF-0089_PATSE35,Zap Gráfica e Editora LTDA,PATSE35,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",1000,0.1995,2
+,,,,,,,,,,,,seller_PANF-0089_PATSE13,Zap Gráfica e Editora LTDA,PATSE13,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",2500,0.1106,2
+,,,,,,,,,,,,seller_PANF-0089_PATSE16,Zap Gráfica e Editora LTDA,PATSE16,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",5000,0.0892,2
+,,,,,,,,,,,,seller_PANF-0089_PATSE19,Zap Gráfica e Editora LTDA,PATSE19,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (140 x 200mm)",10000,0.0792,2
+product_PANF-0090,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",PANF-0090,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0090_PD822,Zap Gráfica e Editora LTDA,PD822,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",100,1.445,1
+,,,,,,,,,,,,seller_PANF-0090_PD825,Zap Gráfica e Editora LTDA,PD825,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",200,1.375,1
+,,,,,,,,,,,,seller_PANF-0090_PATSE31C,Zap Gráfica e Editora LTDA,PATSE31C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",500,0.421,1
+,,,,,,,,,,,,seller_PANF-0090_PATSE31,Zap Gráfica e Editora LTDA,PATSE31,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",1000,0.3145,1
+,,,,,,,,,,,,seller_PANF-0090_PATSE20,Zap Gráfica e Editora LTDA,PATSE20,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",2500,0.1896,1
+,,,,,,,,,,,,seller_PANF-0090_PATSE23,Zap Gráfica e Editora LTDA,PATSE23,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",5000,0.1504,1
+,,,,,,,,,,,,seller_PANF-0090_PATSE26,Zap Gráfica e Editora LTDA,PATSE26,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (200 x 280mm)",10000,0.1394,1
+product_PANF-0091,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",PANF-0091,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0091_PD823,Zap Gráfica e Editora LTDA,PD823,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",100,1.605,1
+,,,,,,,,,,,,seller_PANF-0091_PD826,Zap Gráfica e Editora LTDA,PD826,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",200,1.53,1
+,,,,,,,,,,,,seller_PANF-0091_PATSE36C,Zap Gráfica e Editora LTDA,PATSE36C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",500,0.527,2
+,,,,,,,,,,,,seller_PANF-0091_PATSE36,Zap Gráfica e Editora LTDA,PATSE36,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",1000,0.3665,2
+,,,,,,,,,,,,seller_PANF-0091_PATSE21,Zap Gráfica e Editora LTDA,PATSE21,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",2500,0.1924,2
+,,,,,,,,,,,,seller_PANF-0091_PATSE24,Zap Gráfica e Editora LTDA,PATSE24,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",5000,0.1584,2
+,,,,,,,,,,,,seller_PANF-0091_PATSE27,Zap Gráfica e Editora LTDA,PATSE27,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (200 x 280mm)",10000,0.21,2
+product_PANF-0092,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",PANF-0092,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0092_PD824,Zap Gráfica e Editora LTDA,PD824,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",100,2.315,1
+,,,,,,,,,,,,seller_PANF-0092_PD827,Zap Gráfica e Editora LTDA,PD827,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",200,2.21,1
+,,,,,,,,,,,,seller_PANF-0092_PATSE37C,Zap Gráfica e Editora LTDA,PATSE37C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",500,0.539,2
+,,,,,,,,,,,,seller_PANF-0092_PATSE37,Zap Gráfica e Editora LTDA,PATSE37,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",1000,0.3745,2
+,,,,,,,,,,,,seller_PANF-0092_PATSE22,Zap Gráfica e Editora LTDA,PATSE22,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",2500,0.2124,2
+,,,,,,,,,,,,seller_PANF-0092_PATSE25,Zap Gráfica e Editora LTDA,PATSE25,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",5000,0.1734,2
+,,,,,,,,,,,,seller_PANF-0092_PATSE28,Zap Gráfica e Editora LTDA,PATSE28,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (200 x 280mm)",10000,0.1559,2
+product_PANF-0093,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",PANF-0093,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0093_PATSE38C,Zap Gráfica e Editora LTDA,PATSE38C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",100,2.8999,2
+,,,,,,,,,,,,seller_PANF-0093_PATSE38C1,Zap Gráfica e Editora LTDA,PATSE38C1,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",200,2.775,2
+,,,,,,,,,,,,seller_PANF-0093_PATSE38,Zap Gráfica e Editora LTDA,PATSE38,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",500,0.793,1
+,,,,,,,,,,,,seller_PANF-0093_PATSE39,Zap Gráfica e Editora LTDA,PATSE39,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",1000,0.602,1
+,,,,,,,,,,,,seller_PANF-0093_PATSE40,Zap Gráfica e Editora LTDA,PATSE40,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",2500,0.3692,1
+,,,,,,,,,,,,seller_PANF-0093_PATSE41,Zap Gráfica e Editora LTDA,PATSE41,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",5000,0.2978,1
+,,,,,,,,,,,,seller_PANF-0093_PATSE42,Zap Gráfica e Editora LTDA,PATSE42,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (280 x 400mm)",10000,0.2835,1
+product_PANF-0094,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",PANF-0094,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0094_PATSE43C,Zap Gráfica e Editora LTDA,PATSE43C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",100,3.1899,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE43C1,Zap Gráfica e Editora LTDA,PATSE43C1,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",200,3.06,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE43,Zap Gráfica e Editora LTDA,PATSE43,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",500,0.983,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE44,Zap Gráfica e Editora LTDA,PATSE44,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",1000,0.69,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE45,Zap Gráfica e Editora LTDA,PATSE45,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",2500,0.458,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE46,Zap Gráfica e Editora LTDA,PATSE46,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",5000,0.3704,2
+,,,,,,,,,,,,seller_PANF-0094_PATSE47,Zap Gráfica e Editora LTDA,PATSE47,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (280 x 400mm)",10000,0.3429,2
+product_PANF-0095,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",PANF-0095,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0095_PATSE48C,Zap Gráfica e Editora LTDA,PATSE48C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",100,4.6799,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE48C1,Zap Gráfica e Editora LTDA,PATSE48C1,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",200,4.4799,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE48,Zap Gráfica e Editora LTDA,PATSE48,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",500,1.033,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE49,Zap Gráfica e Editora LTDA,PATSE49,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",1000,0.724,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE59,Zap Gráfica e Editora LTDA,PATSE59,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",2500,0.4152,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE60,Zap Gráfica e Editora LTDA,PATSE60,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",5000,0.3416,2
+,,,,,,,,,,,,seller_PANF-0095_PATSE61,Zap Gráfica e Editora LTDA,PATSE61,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (280 x 400mm)",10000,0.3095,2
+product_CART-0103,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",CART-0103,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_CART-0103_PCB966C2,Zap Gráfica e Editora LTDA,PCB966C2,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",100,2.8999,3
+,,,,,,,,,,,,seller_CART-0103_PCB966C3,Zap Gráfica e Editora LTDA,PCB966C3,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",200,2.775,3
+,,,,,,,,,,,,seller_CART-0103_PCB966C,Zap Gráfica e Editora LTDA,PCB966C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",500,0.884,1
+,,,,,,,,,,,,seller_CART-0103_PCB966,Zap Gráfica e Editora LTDA,PCB966,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",1000,0.667,1
+,,,,,,,,,,,,seller_CART-0103_PCB968,Zap Gráfica e Editora LTDA,PCB968,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",2500,0.3708,1
+,,,,,,,,,,,,seller_CART-0103_PCB969,Zap Gráfica e Editora LTDA,PCB969,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",5000,0.2957,1
+,,,,,,,,,,,,seller_CART-0103_PCB970,Zap Gráfica e Editora LTDA,PCB970,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido (300 x 420mm)",10000,0.2769,1
+product_PANF-0096,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",PANF-0096,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0096_PCB971C2,Zap Gráfica e Editora LTDA,PCB971C2,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",100,3.1899,3
+,,,,,,,,,,,,seller_PANF-0096_PCB971C3,Zap Gráfica e Editora LTDA,PCB971C3,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",200,3.06,3
+,,,,,,,,,,,,seller_PANF-0096_PCB971C,Zap Gráfica e Editora LTDA,PCB971C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",500,1.058,2
+,,,,,,,,,,,,seller_PANF-0096_PCB971,Zap Gráfica e Editora LTDA,PCB971,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",1000,0.729,2
+,,,,,,,,,,,,seller_PANF-0096_PCB972,Zap Gráfica e Editora LTDA,PCB972,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",2500,0.39,2
+,,,,,,,,,,,,seller_PANF-0096_PCB973,Zap Gráfica e Editora LTDA,PCB973,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",5000,0.3159,2
+,,,,,,,,,,,,seller_PANF-0096_PCB974,Zap Gráfica e Editora LTDA,PCB974,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso Preto e Branco (300 x 420mm)",10000,0.2859,2
+product_PANF-0097,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",PANF-0097,"PANFLETOS, FLYERS E FOLHETOS",service,Estúdio Refação,True,True,order,Unidades,Unidades,1,seller_PANF-0097_PCB975C2,Zap Gráfica e Editora LTDA,PCB975C2,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",100,4.6799,3
+,,,,,,,,,,,,seller_PANF-0097_PCB975C3,Zap Gráfica e Editora LTDA,PCB975C3,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",200,4.4799,3
+,,,,,,,,,,,,seller_PANF-0097_PCB975C,Zap Gráfica e Editora LTDA,PCB975C,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",500,1.156,2
+,,,,,,,,,,,,seller_PANF-0097_PCB975,Zap Gráfica e Editora LTDA,PCB975,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",1000,0.805,2
+,,,,,,,,,,,,seller_PANF-0097_PCB976,Zap Gráfica e Editora LTDA,PCB976,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",2500,0.4196,2
+,,,,,,,,,,,,seller_PANF-0097_PCB977,Zap Gráfica e Editora LTDA,PCB977,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",5000,0.3417,2
+,,,,,,,,,,,,seller_PANF-0097_PCB978,Zap Gráfica e Editora LTDA,PCB978,"PANFLETOS, FLYERS E FOLHETOS Couché 90g Colorido Frente e Verso (300 x 420mm)",10000,0.3082,2
